@@ -421,11 +421,18 @@ function showHop(url) {
 function finishHop() {
   clearInterval(hopTimer);
   document.getElementById('hop').classList.remove('open');
-  document.getElementById('hopLater').click();
+  const url = document.getElementById('hopLater').getAttribute('href');
+  // 팝업 차단에 걸리지 않도록 같은 탭에서 이동
+  if (url && url !== '#') window.location.href = url;
+}
+
+function cancelHop() {
+  clearInterval(hopTimer);
+  document.getElementById('hop').classList.remove('open');
 }
 
 document.addEventListener('keydown', function (e) {
-  if (e.key === 'Escape') finishHop();
+  if (e.key === 'Escape') cancelHop();
 });
 
 document.addEventListener('click', function (e) {

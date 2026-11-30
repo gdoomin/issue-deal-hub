@@ -115,6 +115,29 @@
   @media (max-width: 620px) { .stamp { display: none; } }
   @media (max-width: 380px) { .logo img { height: 16px; } .tab { padding: 5px 7px; font-size: 12px; } }
 
+  /* 상단 1줄 안의 가림 토글 */
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    height: 26px;
+    padding: 0 8px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--surface-sub);
+    color: var(--text-muted);
+    font: inherit;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  .chip .ico { font-size: 10px; line-height: 1; }
+  .chip:hover { color: var(--text-mid); }
+  .chip[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+  @media (max-width: 420px) { .chip .ico { display: none; } .chip { padding: 0 7px; font-size: 11px; } }
+
   /* ---------- 리스트 ---------- */
   .wrap { max-width: 900px; margin: 0 auto; padding: 0 12px 40px; }
   .list { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; margin-top: 10px; overflow: hidden; }
@@ -214,55 +237,6 @@
   }
   footer strong { color: var(--text-mid); font-weight: 700; }
   footer a { text-decoration: underline; text-underline-offset: 2px; }
-
-  /* ---------- 확률형 전면(이동 안내) ---------- */
-  .hop {
-    position: fixed;
-    inset: 0;
-    z-index: 200;
-    display: none;
-    align-items: center;
-    justify-content: center;
-    padding: 20px;
-    background: rgba(16, 17, 22, .86);
-    backdrop-filter: blur(3px);
-  }
-  .hop.open { display: flex; }
-  .hopbox {
-    width: 100%;
-    max-width: 330px;
-    background: var(--surface);
-    color: var(--text);
-    border-radius: 14px;
-    padding: 18px 18px 14px;
-    box-shadow: 0 18px 60px rgba(0,0,0,.35);
-    text-align: center;
-  }
-  .hopbox .kicker { font-size: 10.5px; font-weight: 800; letter-spacing: .08em; color: var(--accent); }
-  .hopbox h2 { margin: 6px 0 4px; font-size: 16px; letter-spacing: -0.02em; }
-  .hopbox p { margin: 0 0 12px; font-size: 12px; color: var(--text-muted); line-height: 1.55; }
-  .hopbox .go {
-    display: block;
-    padding: 10px 12px;
-    border-radius: 9px;
-    background: var(--accent);
-    color: #fff;
-    font-weight: 800;
-    font-size: 13.5px;
-  }
-  .hopbox .later {
-    display: block;
-    margin-top: 8px;
-    padding: 8px;
-    font-size: 12px;
-    color: var(--text-muted);
-    background: transparent;
-    border: 0;
-    width: 100%;
-    cursor: pointer;
-    font-family: inherit;
-  }
-  .hopbox .count { margin-top: 6px; font-size: 10.5px; color: var(--text-muted); }
 </style>
 </head>
 <body>
@@ -277,6 +251,7 @@
     </nav>
     <div class="topright">
       <span class="stamp" id="stamp">업데이트 중…</span>
+      <button class="chip" id="hideBtn" type="button" aria-pressed="true" title="정치·후방 글 가리기"><span class="ico" aria-hidden="true">🔞⚖️</span><span id="hideTxt">가림 ON</span></button>
       <button class="iconbtn" id="themeBtn" type="button" aria-label="다크 모드 전환">◐</button>
     </div>
   </div>
@@ -292,23 +267,13 @@
   <div id="footStamp"></div>
 </footer>
 
-<div class="hop" id="hop" role="dialog" aria-modal="true" aria-labelledby="hopTitle">
-  <div class="hopbox">
-    <div class="kicker">잠깐, 코숏</div>
-    <h2 id="hopTitle">코스트코 할인·재고, 매일 아침 한 번에</h2>
-    <p>가고 싶은 매장의 재고와 이번 주 할인을<br />코숏에서 바로 확인하세요.</p>
-    <a class="go" id="hopGo" href="https://coshort.co.kr" target="_blank" rel="noopener">코숏 열기</a>
-    <a class="later" id="hopLater" href="#" target="_blank" rel="noopener noreferrer">원문으로 바로 이동 →</a>
-    <div class="count" id="hopCount"></div>
-  </div>
-</div>
-
 <script>
-// 전면(이동 안내) 노출 확률. 0 이면 전면 없이 바로 원문으로 이동합니다.
-const INTERSTITIAL_PROBABILITY = 0.3;
-const INTERSTITIAL_COOLDOWN_MS = 60 * 1000;
+const state = { data: null, tab: 'all', hideSensitive: true };
+try { state.hideSensitive = localStorage.getItem('pinakes_hide_sensitive') !== '0'; } catch (e) {}
 
-const state = { data: null, tab: 'all' };
+function isHidden(it) {
+  return !!(it.isSensitive || it.isNsfw || it.isPolitics);
+}
 
 const eyeSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="2.6"/></svg>';
 const likeSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 21V10l5-7 1.6 1.2c.5.4.7 1 .6 1.6L13 10h5.6c1.3 0 2.2 1.2 1.9 2.4l-1.6 6.6c-.2.9-1 1.5-1.9 1.5H7z"/><path d="M7 10H3v11h4"/></svg>';
@@ -327,7 +292,7 @@ function rowHtml(it, rank) {
   const flag = it.isNsfw ? '<span class="n19">19</span>' : '';
   const l = Number(it.likes) || 0;
   const c = Number(it.comments) || 0;
-  return '<a class="row" href="' + escapeAttr(it.url) + '" target="_blank" rel="noopener noreferrer" data-url="' + escapeAttr(it.url) + '">'
+  return '<a class="row" href="' + escapeAttr(it.url) + '" target="_blank" rel="noopener noreferrer">'
     + '<span class="rk">' + rank + '</span>'
     + '<span class="rw"><span class="tt">' + flag + escapeHtml(title) + '</span></span>'
     + '<span class="meta">'
@@ -355,11 +320,18 @@ function escapeAttr(s) { return escapeHtml(s); }
 function render() {
   const list = document.getElementById('list');
   if (!state.data) return;
-  const items = (state.data.items || []).filter(function (it) {
+  const all = state.data.items || [];
+  const inTab = all.filter(function (it) {
     return state.tab === 'all' || it.category === state.tab;
   });
+  const items = inTab.filter(function (it) {
+    return !(state.hideSensitive && isHidden(it));
+  });
   if (!items.length) {
-    list.innerHTML = '<div class="empty">표시할 글이 없습니다.</div>';
+    const hiddenCount = inTab.length - items.length;
+    list.innerHTML = hiddenCount > 0
+      ? '<div class="empty">정치·후방 글 ' + hiddenCount + '건을 가리는 중입니다. 위쪽 <b>가림</b>을 끄면 표시됩니다.</div>'
+      : '<div class="empty">표시할 글이 없습니다.</div>';
     return;
   }
   // 코숏 2줄 배너는 목록 길이의 1/3, 2/3 지점에 한 번씩 (최대 2곳)
@@ -396,56 +368,26 @@ document.getElementById('themeBtn').addEventListener('click', function () {
   try { localStorage.setItem('pinakes_theme', on ? 'dark' : 'light'); } catch (e) {}
 });
 
-// ---------- 확률형 전면 + 원문 이동 ----------
-let lastHop = 0;
-let hopTimer = null;
+// 정치·후방 가림 토글 (기본 ON, 상태는 브라우저에 저장)
+const hideBtn = document.getElementById('hideBtn');
+const hideTxt = document.getElementById('hideTxt');
 
-function showHop(url) {
-  const hop = document.getElementById('hop');
-  const count = document.getElementById('hopCount');
-  const later = document.getElementById('hopLater');
-  const go = document.getElementById('hopGo');
-  later.href = url;
-  hop.classList.add('open');
-  let left = 3;
-  count.textContent = left + '초 뒤 원문으로 이동합니다';
-  go.onclick = function () { clearInterval(hopTimer); hop.classList.remove('open'); };
-  clearInterval(hopTimer);
-  hopTimer = setInterval(function () {
-    left -= 1;
-    if (left <= 0) { finishHop(); return; }
-    count.textContent = left + '초 뒤 원문으로 이동합니다';
-  }, 1000);
+function syncHideBtn() {
+  hideBtn.setAttribute('aria-pressed', state.hideSensitive ? 'true' : 'false');
+  hideTxt.textContent = state.hideSensitive ? '가림 ON' : '가림 OFF';
+  hideBtn.title = state.hideSensitive
+    ? '정치·후방 글을 가리는 중 — 눌러서 모두 표시'
+    : '정치·후방 글 표시 중 — 눌러서 가리기';
 }
 
-function finishHop() {
-  clearInterval(hopTimer);
-  document.getElementById('hop').classList.remove('open');
-  const url = document.getElementById('hopLater').getAttribute('href');
-  // 팝업 차단에 걸리지 않도록 같은 탭에서 이동
-  if (url && url !== '#') window.location.href = url;
-}
-
-function cancelHop() {
-  clearInterval(hopTimer);
-  document.getElementById('hop').classList.remove('open');
-}
-
-document.addEventListener('keydown', function (e) {
-  if (e.key === 'Escape') cancelHop();
+hideBtn.addEventListener('click', function () {
+  state.hideSensitive = !state.hideSensitive;
+  try { localStorage.setItem('pinakes_hide_sensitive', state.hideSensitive ? '1' : '0'); } catch (e) {}
+  syncHideBtn();
+  render();
 });
 
-document.addEventListener('click', function (e) {
-  if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-  const a = e.target.closest('a.row');
-  if (!a || !a.dataset.url) return;
-  const now = Date.now();
-  if (INTERSTITIAL_PROBABILITY > 0 && Math.random() < INTERSTITIAL_PROBABILITY && now - lastHop > INTERSTITIAL_COOLDOWN_MS) {
-    e.preventDefault();
-    lastHop = now;
-    showHop(a.dataset.url);
-  }
-}, true);
+syncHideBtn();
 
 // ---------- 데이터 ----------
 fetch('./data.json', { cache: 'no-store' })

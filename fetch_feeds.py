@@ -3,6 +3,7 @@
 
 - 소스별 '베스트/인기' 목록을 병렬로 수집 (약 200건 목표)
 - 제목 토큰 유사도로 같은 사건을 묶어 중복 제거
+- 소스별 상한 + 커뮤니티 골고루 섞기 (한 곳이 상단을 독점하지 않도록)
 - AI 요약은 사용하지 않는다 (제목 클릭 시 원문으로 바로 이동하므로 불필요)
 """
 
@@ -22,6 +23,13 @@ from lxml import etree, html
 
 KST = timezone(timedelta(hours=9))
 TARGET_ITEMS = 200
+
+# 커뮤니티 편중 완화
+SOURCE_CAP = 25         # 한 소스가 200건 중 차지할 수 있는 최대 건수
+SOURCE_FLOOR = 5        # 한 소스가 최소한 이만큼은 목록에 보이게 (조회수가 없어도)
+DIVERSITY_WINDOW = 10   # 최근 N건 안에서
+DIVERSITY_MAX = 3       # 같은 소스는 최대 이 건까지만
+DIVERSITY_RUN = 2       # 같은 소스 연속 배치 최대 개수
 
 HEADERS = {
     "User-Agent": (
@@ -602,12 +610,80 @@ def dedupe(items: list[dict]) -> list[dict]:
     return out
 
 
+def cap_per_source(items: list[dict], cap: int) -> list[dict]:
+    """소스별 상한. 점수 높은 순으로 정렬된 순서를 그대로 두고 초과분만 버린다."""
+    used: dict[str, int] = {}
+    out: list[dict] = []
+    for it in items:
+        n = used.get(it["source"], 0)
+        if n >= cap:
+            continue
+        used[it["source"]] = n + 1
+        out.append(it)
+    return out
+
+
+def diversify(items: list[dict], target: int, floor: int = SOURCE_FLOOR) -> list[dict]:
+    """조회수(점수) 순서를 지키면서 여러 커뮤니티 글이 골고루 섞이게 재배열한다.
+
+    매번 '남은 글 중 점수가 가장 높은 소스'를 고르되,
+    같은 소스가 연속으로 붙지 않고(DIVERSITY_RUN),
+    최근 DIVERSITY_WINDOW 건 안에서 DIVERSITY_MAX 건을 넘지 않게 한다.
+    조회수를 안 보여 주는 소스도 목록에 최소 floor 건은 들어가도록 마지막 즈음에 채운다.
+    """
+    queues: dict[str, list[dict]] = {}
+    for it in items:
+        queues.setdefault(it["source"], []).append(it)
+    pos: dict[str, int] = {src: 0 for src in queues}
+    need = {src: min(floor, len(q)) for src, q in queues.items()}
+    taken: dict[str, int] = {src: 0 for src in queues}
+    out: list[dict] = []
+    recent: list[str] = []
+
+    while len(out) < target:
+        pending = [src for src in queues if pos[src] < len(queues[src])]
+        if not pending:
+            break
+
+        def allowed(src: str) -> bool:
+            if len(recent) >= DIVERSITY_RUN and all(s == src for s in recent[-DIVERSITY_RUN:]):
+                return False
+            return recent[-(DIVERSITY_WINDOW - 1):].count(src) < DIVERSITY_MAX
+
+        deficit = sum(max(0, need[src] - taken[src]) for src in pending)
+        if target - len(out) <= deficit:
+            # 남은 자리가 '최소 노출' 몫뿐이면 그 소스들을 돌아가며 채운다
+            pool = [src for src in pending if need[src] > taken[src]]
+            pool.sort(key=lambda s: (taken[s] / need[s], -queues[s][pos[s]]["hotScore"]))
+            if len(pool) > 1 and recent and pool[0] == recent[-1]:
+                pool[0], pool[1] = pool[1], pool[0]
+            pick = pool[0]
+        else:
+            candidates = [src for src in pending if allowed(src)] or pending
+            pick = max(candidates, key=lambda s: queues[s][pos[s]]["hotScore"])
+        out.append(queues[pick][pos[pick]])
+        pos[pick] += 1
+        taken[pick] += 1
+        recent.append(pick)
+        if len(recent) > DIVERSITY_WINDOW * 2:
+            recent = recent[-DIVERSITY_WINDOW:]
+    return out
+
+
 def main() -> None:
     raw, stats = collect()
     clusters = dedupe(raw)
     issue = [it for it in clusters if it["category"] == "issue"]
     deal = [it for it in clusters if it["category"] == "deal"]
-    keep = clusters[:TARGET_ITEMS]
+
+    # 상한을 걸어도 200건이 안 차면 상한을 조금씩 풀어 목표 건수를 채운다
+    cap = SOURCE_CAP
+    while True:
+        capped = cap_per_source(clusters, cap)
+        if len(capped) >= TARGET_ITEMS or cap >= len(clusters):
+            break
+        cap += 5
+    keep = diversify(capped, TARGET_ITEMS)
 
     payload = {
         "updated_at": datetime.now(KST).strftime("%Y-%m-%d %H:%M KST"),
@@ -621,8 +697,17 @@ def main() -> None:
     out.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
     print("saved", out)
     print("raw", len(raw), "clusters", len(clusters), "kept", len(keep),
-          "issue", len(issue), "deal", len(deal))
+          "issue", len(issue), "deal", len(deal), "cap", cap)
     print("stats", stats)
+    per_source: dict[str, int] = {}
+    for it in keep:
+        per_source[it["source"]] = per_source.get(it["source"], 0) + 1
+    print("sources", dict(sorted(per_source.items(), key=lambda kv: -kv[1])))
+    run = best = 1
+    for a, b in zip(keep, keep[1:]):
+        run = run + 1 if a["source"] == b["source"] else 1
+        best = max(best, run)
+    print("max_same_source_run", best)
 
 
 if __name__ == "__main__":

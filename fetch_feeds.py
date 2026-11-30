@@ -132,18 +132,28 @@ def make_id(url: str) -> str:
     return hashlib.md5(url.encode("utf-8")).hexdigest()[:12]
 
 
+def clean_title(title: str) -> str:
+    """목록 마크업이 제목에 섞여 들어온 꼬리표를 걷어낸다."""
+    t = clean_text(title)
+    t = re.sub(r"\s*답글추천\s*\+?\s*\d*\s*$", "", t)
+    t = re.sub(r"\s*\[?\d{1,4}\]?\s*답글추천.*$", "", t)
+    t = COMMENT_SUFFIX.sub("", t).strip()
+    return t
+
+
 def item(source, source_id, category, title, url, views, likes, comments, time_label) -> dict:
-    title = clean_text(title)
+    raw_title = clean_text(title)
+    comment_count = int(comments or 0) or comments_in_title(raw_title)
     return {
         "id": make_id(url),
         "category": category,
         "source": source,
         "source_id": source_id,
-        "title": strip_comments(title),
+        "title": clean_title(raw_title),
         "url": url,
         "views": int(views or 0),
         "likes": int(likes or 0),
-        "comments": int(comments or 0) or comments_in_title(title),
+        "comments": comment_count,
         "time_label": clean_text(time_label) or "오늘",
     }
 

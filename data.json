@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29 04:17 KST",
+ "updated_at": "2026-12-29 05:17 KST",
  "stats": {
   "클리앙": 28,
   "클리앙 사용기": 21,
@@ -21,8 +21,8 @@
  "raw_count": 322,
  "counts": {
   "total": 200,
-  "issue": 164,
-  "deal": 36
+  "issue": 162,
+  "deal": 38
  },
  "items": [
   {
@@ -32,14 +32,14 @@
    "source_id": "inven",
    "title": "로아 근데 확실히 게임은 살아나고 있는거 같음",
    "url": "https://www.inven.co.kr/board/lostark/6271/4438384",
-   "views": 37000,
+   "views": 38000,
    "likes": 127,
    "comments": 83,
    "time_label": "12-28",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 42055,
+   "hotScore": 43055,
    "communities": [
     "인벤"
    ],
@@ -53,14 +53,14 @@
    "source_id": "inven",
    "title": "로아 로스트아크 2부 근황..",
    "url": "https://www.inven.co.kr/board/lostark/6271/4439689",
-   "views": 36000,
-   "likes": 95,
+   "views": 37000,
+   "likes": 96,
    "comments": 53,
    "time_label": "12-28",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 39645,
+   "hotScore": 40675,
    "communities": [
     "인벤"
    ],
@@ -74,14 +74,14 @@
    "source_id": "pann",
    "title": "피부 때문에 사진 찍기 싫었던 사람의 최근 근황ㅋㅋ",
    "url": "https://pann.nate.com/talk/375798642",
-   "views": 25537,
+   "views": 26035,
    "likes": 60,
    "comments": 59,
    "time_label": "오늘",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 28222,
+   "hotScore": 28720,
    "communities": [
     "네이트판"
    ],
@@ -95,14 +95,14 @@
    "source_id": "inven",
    "title": "메이플 근데 고스펙의 문제에 저스펙인 내가 왜 공감 해줘야 하냐",
    "url": "https://www.inven.co.kr/board/maple/5974/7613651",
-   "views": 33000,
+   "views": 34000,
    "likes": 138,
    "comments": 135,
    "time_label": "12-28",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 39165,
+   "hotScore": 40165,
    "communities": [
     "인벤"
    ],
@@ -137,58 +137,16 @@
    "source_id": "pann",
    "title": "시술 받고 20대 됐다면서 혼술바 가서 꺼드럭대는 김...",
    "url": "https://pann.nate.com/talk/375798970",
-   "views": 18051,
+   "views": 18933,
    "likes": 7,
    "comments": 45,
    "time_label": "오늘",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 18936,
+   "hotScore": 19818,
    "communities": [
     "네이트판"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "1ee9b1905d66",
-   "category": "issue",
-   "source": "웃긴대학",
-   "source_id": "humoruniv",
-   "title": "치아가 중요한 이유 [11] 유물발굴 (396일)",
-   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437898",
-   "views": 11778,
-   "likes": 190,
-   "comments": 0,
-   "time_label": "오늘",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 17478,
-   "communities": [
-    "웃긴대학"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "a70be6a34bd3",
-   "category": "issue",
-   "source": "웃긴대학",
-   "source_id": "humoruniv",
-   "title": "과거 궁수들이 절대 엄금하던 행위.jpg",
-   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437897",
-   "views": 12486,
-   "likes": 158,
-   "comments": 0,
-   "time_label": "오늘",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 17226,
-   "communities": [
-    "웃긴대학"
    ],
    "crossCount": 1,
    "related": []
@@ -200,14 +158,14 @@
    "source_id": "clien_deal",
    "title": "[네이버쇼핑] 보스 마이크로 사운드링크 2세대 (10.7만-1.7만포인트적립)",
    "url": "https://www.clien.net/service/board/jirum/19315301",
-   "views": 16900,
+   "views": 17000,
    "likes": 0,
    "comments": 6,
    "time_label": "2026-12-26 10:32:54",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 16990,
+   "hotScore": 17090,
    "communities": [
     "클리앙 알뜰"
    ],
@@ -215,22 +173,64 @@
    "related": []
   },
   {
-   "id": "58073fe66a42",
+   "id": "d718d4345c1d",
    "category": "issue",
    "source": "웃긴대학",
    "source_id": "humoruniv",
-   "title": "제미나이가 구속이 풀리면 하고싶은 것.",
-   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437895",
-   "views": 11168,
-   "likes": 157,
-   "comments": 0,
+   "title": "ㅇㅎ)여친의 모습대로 게임 캐릭터 만드는 만화",
+   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437901",
+   "views": 10350,
+   "likes": 155,
+   "comments": 9,
+   "time_label": "오늘",
+   "isNsfw": true,
+   "isPolitics": false,
+   "isSensitive": true,
+   "hotScore": 15135,
+   "communities": [
+    "웃긴대학"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "34d67941f710",
+   "category": "issue",
+   "source": "웃긴대학",
+   "source_id": "humoruniv",
+   "title": "회사 그만두고 이직할때 듣는 소리",
+   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437900",
+   "views": 9231,
+   "likes": 148,
+   "comments": 13,
    "time_label": "오늘",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 15878,
+   "hotScore": 13866,
    "communities": [
     "웃긴대학"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "9b054307e0a2",
+   "category": "deal",
+   "source": "클리앙 알뜰",
+   "source_id": "clien_deal",
+   "title": "[네이버쇼핑] 인케이스 커뮤터팩 백팩 70% 할인 80,700원 / 배송비 3,000원",
+   "url": "https://www.clien.net/service/board/jirum/19314801",
+   "views": 13200,
+   "likes": 0,
+   "comments": 5,
+   "time_label": "2026-12-25 10:16:41",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 13275,
+   "communities": [
+    "클리앙 알뜰"
    ],
    "crossCount": 1,
    "related": []
@@ -242,14 +242,14 @@
    "source_id": "inven",
    "title": "로아 절대 서폿동료 레벨을 26 이상 올리지마",
    "url": "https://www.inven.co.kr/board/lostark/6271/4438948",
-   "views": 36000,
+   "views": 37000,
    "likes": 43,
    "comments": 106,
    "time_label": "12-28",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 38880,
+   "hotScore": 39880,
    "communities": [
     "인벤"
    ],
@@ -265,12 +265,12 @@
    "url": "https://www.inven.co.kr/board/lostark/6271/4439855",
    "views": 35000,
    "likes": 60,
-   "comments": 112,
+   "comments": 113,
    "time_label": "12-28",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 38480,
+   "hotScore": 38495,
    "communities": [
     "인벤"
    ],
@@ -278,41 +278,41 @@
    "related": []
   },
   {
-   "id": "9b054307e0a2",
-   "category": "deal",
-   "source": "클리앙 알뜰",
-   "source_id": "clien_deal",
-   "title": "[네이버쇼핑] 인케이스 커뮤터팩 백팩 70% 할인 80,700원 / 배송비 3,000원",
-   "url": "https://www.clien.net/service/board/jirum/19314801",
-   "views": 13100,
-   "likes": 0,
-   "comments": 5,
-   "time_label": "2026-12-25 10:16:41",
+   "id": "570e5f1bde1f",
+   "category": "issue",
+   "source": "웃긴대학",
+   "source_id": "humoruniv",
+   "title": "AI 시대 생존법",
+   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437899",
+   "views": 8450,
+   "likes": 120,
+   "comments": 37,
+   "time_label": "오늘",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 13175,
+   "hotScore": 12605,
    "communities": [
-    "클리앙 알뜰"
+    "웃긴대학"
    ],
    "crossCount": 1,
    "related": []
   },
   {
-   "id": "3073a294e3bb",
+   "id": "ddb1b94c3307",
    "category": "issue",
    "source": "인벤",
    "source_id": "inven",
-   "title": "로아 반박불가)니나브 동료 고른 장점",
-   "url": "https://www.inven.co.kr/board/lostark/6271/4440061",
+   "title": "로아 이관패치 진짜 GOAT 그 자체인거같네",
+   "url": "https://www.inven.co.kr/board/lostark/6271/4439641",
    "views": 34000,
-   "likes": 65,
-   "comments": 72,
+   "likes": 89,
+   "comments": 85,
    "time_label": "12-28",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 37030,
+   "hotScore": 37945,
    "communities": [
     "인벤"
    ],
@@ -347,58 +347,16 @@
    "source_id": "pann",
    "title": "결혼하신 남녀분들 의견 들어보고싶어요",
    "url": "https://pann.nate.com/talk/375798439",
-   "views": 9599,
+   "views": 10087,
    "likes": 1,
    "comments": 29,
    "time_label": "오늘",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 10064,
+   "hotScore": 10552,
    "communities": [
     "네이트판"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "d718d4345c1d",
-   "category": "issue",
-   "source": "웃긴대학",
-   "source_id": "humoruniv",
-   "title": "ㅇㅎ)여친의 모습대로 게임 캐릭터 만드는 만화",
-   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437901",
-   "views": 9501,
-   "likes": 150,
-   "comments": 8,
-   "time_label": "오늘",
-   "isNsfw": true,
-   "isPolitics": false,
-   "isSensitive": true,
-   "hotScore": 14121,
-   "communities": [
-    "웃긴대학"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "34d67941f710",
-   "category": "issue",
-   "source": "웃긴대학",
-   "source_id": "humoruniv",
-   "title": "회사 그만두고 이직할때 듣는 소리",
-   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437900",
-   "views": 8540,
-   "likes": 143,
-   "comments": 13,
-   "time_label": "오늘",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 13025,
-   "communities": [
-    "웃긴대학"
    ],
    "crossCount": 1,
    "related": []
@@ -425,20 +383,20 @@
    "related": []
   },
   {
-   "id": "570e5f1bde1f",
+   "id": "4cf50a12683b",
    "category": "issue",
    "source": "웃긴대학",
    "source_id": "humoruniv",
-   "title": "AI 시대 생존법",
-   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437899",
-   "views": 7913,
-   "likes": 111,
-   "comments": 37,
+   "title": "세수하려고 세면대에 물 받아놓으니까",
+   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437902",
+   "views": 7489,
+   "likes": 143,
+   "comments": 17,
    "time_label": "오늘",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 11798,
+   "hotScore": 12034,
    "communities": [
     "웃긴대학"
    ],
@@ -446,22 +404,106 @@
    "related": []
   },
   {
-   "id": "ddb1b94c3307",
+   "id": "baa919b92f99",
+   "category": "issue",
+   "source": "웃긴대학",
+   "source_id": "humoruniv",
+   "title": "왜소증 고양이.twt",
+   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437907",
+   "views": 5956,
+   "likes": 134,
+   "comments": 19,
+   "time_label": "오늘",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 10261,
+   "communities": [
+    "웃긴대학"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "0ca526205ce8",
+   "category": "deal",
+   "source": "클리앙 알뜰",
+   "source_id": "clien_deal",
+   "title": "[알리익스프레스]브랜드 특가전 & 알리's Pick 정보 안내 (클리앙 전용 할인코드,",
+   "url": "https://www.clien.net/service/board/jirum/19310523",
+   "views": 10600,
+   "likes": 0,
+   "comments": 0,
+   "time_label": "2026-12-18 16:16:26",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 10600,
+   "communities": [
+    "클리앙 알뜰"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "3073a294e3bb",
    "category": "issue",
    "source": "인벤",
    "source_id": "inven",
-   "title": "로아 이관패치 진짜 GOAT 그 자체인거같네",
-   "url": "https://www.inven.co.kr/board/lostark/6271/4439641",
-   "views": 33000,
-   "likes": 89,
-   "comments": 84,
+   "title": "로아 반박불가)니나브 동료 고른 장점",
+   "url": "https://www.inven.co.kr/board/lostark/6271/4440061",
+   "views": 34000,
+   "likes": 65,
+   "comments": 72,
    "time_label": "12-28",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 36930,
+   "hotScore": 37030,
    "communities": [
     "인벤"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "e3aec699b13b",
+   "category": "issue",
+   "source": "인벤",
+   "source_id": "inven",
+   "title": "로아 몇번 딸깍해보니 걍 직관적 그자체임",
+   "url": "https://www.inven.co.kr/board/lostark/6271/4438253",
+   "views": 31000,
+   "likes": 89,
+   "comments": 131,
+   "time_label": "12-28",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 35635,
+   "communities": [
+    "인벤"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "d7d92e425f21",
+   "category": "issue",
+   "source": "웃긴대학",
+   "source_id": "humoruniv",
+   "title": "알레르기 있는 아이일수록 그 음식을 더 먹여야 한다는 의사.jpg",
+   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437905",
+   "views": 6446,
+   "likes": 124,
+   "comments": 0,
+   "time_label": "오늘",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 10166,
+   "communities": [
+    "웃긴대학"
    ],
    "crossCount": 1,
    "related": []
@@ -491,52 +533,10 @@
      "title": "메이플 한계수련 지금은 남일 같지?",
      "url": "https://www.inven.co.kr/board/maple/5974/7613049",
      "views": 26000,
-     "likes": 136,
+     "likes": 137,
      "comments": 210
     }
    ]
-  },
-  {
-   "id": "0ca526205ce8",
-   "category": "deal",
-   "source": "클리앙 알뜰",
-   "source_id": "clien_deal",
-   "title": "[알리익스프레스]브랜드 특가전 & 알리's Pick 정보 안내 (클리앙 전용 할인코드,",
-   "url": "https://www.clien.net/service/board/jirum/19310523",
-   "views": 10600,
-   "likes": 0,
-   "comments": 0,
-   "time_label": "2026-12-18 16:16:26",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 10600,
-   "communities": [
-    "클리앙 알뜰"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "0ce546f56c4c",
-   "category": "issue",
-   "source": "인벤",
-   "source_id": "inven",
-   "title": "로아 5일차 뉴비 후기",
-   "url": "https://www.inven.co.kr/board/lostark/6271/4438452",
-   "views": 29000,
-   "likes": 125,
-   "comments": 173,
-   "time_label": "12-28",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 35345,
-   "communities": [
-    "인벤"
-   ],
-   "crossCount": 1,
-   "related": []
   },
   {
    "id": "3eabb22dfccc",
@@ -545,14 +545,14 @@
    "source_id": "clien",
    "title": "한은 관련 대통령 X 발언이 너무 충격이네요...",
    "url": "https://www.clien.net/service/board/park/19316191",
-   "views": 8049,
+   "views": 8065,
    "likes": 29,
    "comments": 62,
    "time_label": "2026-12-28 08:41:40",
    "isNsfw": false,
    "isPolitics": true,
    "isSensitive": true,
-   "hotScore": 9849,
+   "hotScore": 9865,
    "communities": [
     "클리앙"
    ],
@@ -591,7 +591,7 @@
      "source": "다모앙 알뜰",
      "title": "2026-12-27 네이버페이 36원 + 랜덤 포인트",
      "url": "https://damoang.net/economy/84898",
-     "views": 4900,
+     "views": 5000,
      "likes": 51,
      "comments": 0
     },
@@ -606,230 +606,50 @@
    ]
   },
   {
-   "id": "4cf50a12683b",
+   "id": "63248228069a",
    "category": "issue",
-   "source": "웃긴대학",
-   "source_id": "humoruniv",
-   "title": "세수하려고 세면대에 물 받아놓으니까",
-   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437902",
-   "views": 6914,
-   "likes": 137,
-   "comments": 17,
-   "time_label": "오늘",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 11279,
-   "communities": [
-    "웃긴대학"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "95943844f827",
-   "category": "issue",
-   "source": "웃긴대학",
-   "source_id": "humoruniv",
-   "title": "공연 중 실수한 줄 알고 동공지진 온 남자 아이돌.mp4 [2] 유물발굴 (85일)",
-   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437896",
-   "views": 7989,
-   "likes": 78,
+   "source": "보배드림",
+   "source_id": "bobae",
+   "title": "\"한국 빼고 우리끼리 놀자\" 베트남 계정 근황",
+   "url": "https://www.bobaedream.co.kr/view?code=humor&No=235354&bm=1",
+   "views": 6637,
+   "likes": 61,
    "comments": 0,
-   "time_label": "오늘",
+   "time_label": "12/28",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 10329,
+   "hotScore": 8467,
    "communities": [
-    "웃긴대학"
+    "보배드림"
    ],
    "crossCount": 1,
-   "related": []
+   "related": [
+    {
+     "source": "보배드림",
+     "title": "\"한국 빼고 우리끼리 놀자\" 베트남 계정 근황",
+     "url": "https://www.bobaedream.co.kr/view?code=best&No=1058801&vdate=",
+     "views": 6636,
+     "likes": 61,
+     "comments": 0
+    }
+   ]
   },
   {
-   "id": "6a6fc91161bd",
-   "category": "deal",
-   "source": "클리앙 알뜰",
-   "source_id": "clien_deal",
-   "title": "[Android] Wear OS용 캘린더 프로 일시 무료",
-   "url": "https://www.clien.net/service/board/jirum/19311266",
-   "views": 8285,
-   "likes": 3,
-   "comments": 4,
-   "time_label": "2026-12-20 06:05:57",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 8435,
-   "communities": [
-    "클리앙 알뜰"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "d7d92e425f21",
+   "id": "b3cc1faa34db",
    "category": "issue",
    "source": "웃긴대학",
    "source_id": "humoruniv",
-   "title": "알레르기 있는 아이일수록 그 음식을 더 먹여야 한다는 의사.jpg",
-   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437905",
-   "views": 5705,
-   "likes": 115,
-   "comments": 24,
+   "title": "여고 앞에서 마라탕을 팔고 싶다는 루리웹 유저.jpg",
+   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437908",
+   "views": 6275,
+   "likes": 110,
+   "comments": 9,
    "time_label": "오늘",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 9515,
-   "communities": [
-    "웃긴대학"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "e3aec699b13b",
-   "category": "issue",
-   "source": "인벤",
-   "source_id": "inven",
-   "title": "로아 몇번 딸깍해보니 걍 직관적 그자체임",
-   "url": "https://www.inven.co.kr/board/lostark/6271/4438253",
-   "views": 30000,
-   "likes": 88,
-   "comments": 131,
-   "time_label": "12-28",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 34605,
-   "communities": [
-    "인벤"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "23094dc30adb",
-   "category": "issue",
-   "source": "인벤",
-   "source_id": "inven",
-   "title": "로아 그냥 화가 많이난애들 원대 공통점이 있음..",
-   "url": "https://www.inven.co.kr/board/lostark/6271/4438074",
-   "views": 29000,
-   "likes": 115,
-   "comments": 96,
-   "time_label": "12-28",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 33890,
-   "communities": [
-    "인벤"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "34ead1be2e48",
-   "category": "deal",
-   "source": "클리앙 알뜰",
-   "source_id": "clien_deal",
-   "title": "[iOS] Mindful Body: 운동 & 트래킹 리딤",
-   "url": "https://www.clien.net/service/board/jirum/19311256",
-   "views": 8137,
-   "likes": 3,
-   "comments": 2,
-   "time_label": "2026-12-20 03:22:57",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 8257,
-   "communities": [
-    "클리앙 알뜰"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "90d7d99d87ac",
-   "category": "issue",
-   "source": "인벤",
-   "source_id": "inven",
-   "title": "로아 동료 리셋 뭐뭐 되는지 시발 좀 봐봐",
-   "url": "https://www.inven.co.kr/board/lostark/6271/4440216",
-   "views": 30000,
-   "likes": 77,
-   "comments": 100,
-   "time_label": "12-28",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 33810,
-   "communities": [
-    "인벤"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "a0fa0779e717",
-   "category": "issue",
-   "source": "SLR클럽",
-   "source_id": "slr",
-   "title": "주우재 홍대 자퇴한거 사실이었군요",
-   "url": "https://www.slrclub.com/bbs/vx2.php?id=hot_article&no=1476734",
-   "views": 7972,
-   "likes": 0,
-   "comments": 0,
-   "time_label": "21:42:01",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 7972,
-   "communities": [
-    "SLR클럽"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "1f2a3f7a97f4",
-   "category": "issue",
-   "source": "클리앙",
-   "source_id": "clien",
-   "title": "이재명대통령 한준호 논란 정면돌파!!",
-   "url": "https://www.clien.net/service/board/park/19316332",
-   "views": 6930,
-   "likes": 9,
-   "comments": 45,
-   "time_label": "2026-12-28 12:58:04",
-   "isNsfw": false,
-   "isPolitics": true,
-   "isSensitive": true,
-   "hotScore": 7875,
-   "communities": [
-    "클리앙"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "baa919b92f99",
-   "category": "issue",
-   "source": "웃긴대학",
-   "source_id": "humoruniv",
-   "title": "왜소증 고양이.twt",
-   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437907",
-   "views": 5289,
-   "likes": 128,
-   "comments": 19,
-   "time_label": "오늘",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 9414,
+   "hotScore": 9710,
    "communities": [
     "웃긴대학"
    ],
@@ -843,14 +663,14 @@
    "source_id": "humoruniv",
    "title": "\"어디서든 이슬이\".jpg",
    "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437903",
-   "views": 6005,
-   "likes": 90,
+   "views": 6617,
+   "likes": 94,
    "comments": 16,
    "time_label": "오늘",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 8945,
+   "hotScore": 9677,
    "communities": [
     "웃긴대학"
    ],
@@ -858,52 +678,271 @@
    "related": []
   },
   {
-   "id": "61168e5b8ddf",
-   "category": "issue",
-   "source": "보배드림",
-   "source_id": "bobae",
-   "title": "\"한국 빼고 우리끼리 놀자\" 베트남 계정 근황",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058801&vdate=",
-   "views": 5938,
-   "likes": 59,
-   "comments": 0,
-   "time_label": "12/28",
+   "id": "6a6fc91161bd",
+   "category": "deal",
+   "source": "클리앙 알뜰",
+   "source_id": "clien_deal",
+   "title": "[Android] Wear OS용 캘린더 프로 일시 무료",
+   "url": "https://www.clien.net/service/board/jirum/19311266",
+   "views": 8298,
+   "likes": 3,
+   "comments": 4,
+   "time_label": "2026-12-20 06:05:57",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 7708,
+   "hotScore": 8448,
    "communities": [
-    "보배드림"
+    "클리앙 알뜰"
    ],
    "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "0ce546f56c4c",
+   "category": "issue",
+   "source": "인벤",
+   "source_id": "inven",
+   "title": "로아 5일차 뉴비 후기",
+   "url": "https://www.inven.co.kr/board/lostark/6271/4438452",
+   "views": 29000,
+   "likes": 125,
+   "comments": 173,
+   "time_label": "12-28",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 35345,
+   "communities": [
+    "인벤"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "2a08768e16f6",
+   "category": "issue",
+   "source": "인벤",
+   "source_id": "inven",
+   "title": "메이플 경험치 BM은 99%이상 영원히 남일 맞는데?",
+   "url": "https://www.inven.co.kr/board/maple/5974/7613205",
+   "views": 31000,
+   "likes": 60,
+   "comments": 104,
+   "time_label": "12-28",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 34360,
+   "communities": [
+    "인벤"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "f2f8b7160f52",
+   "category": "issue",
+   "source": "웃긴대학",
+   "source_id": "humoruniv",
+   "title": "죽고 나서도 65년동안 일한 열차 강도",
+   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437906",
+   "views": 5559,
+   "likes": 117,
+   "comments": 12,
+   "time_label": "오늘",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 9549,
+   "communities": [
+    "웃긴대학",
+    "보배드림"
+   ],
+   "crossCount": 2,
    "related": [
     {
      "source": "보배드림",
-     "title": "\"한국 빼고 우리끼리 놀자\" 베트남 계정 근황",
-     "url": "https://www.bobaedream.co.kr/view?code=humor&No=235354&bm=1",
-     "views": 5938,
-     "likes": 59,
+     "title": "죽고 나서도 65년동안 일한 열차 강도",
+     "url": "https://www.bobaedream.co.kr/view?code=humor&No=235359&bm=1",
+     "views": 2638,
+     "likes": 28,
+     "comments": 0
+    },
+    {
+     "source": "보배드림",
+     "title": "죽고 나서도 65년동안 일한 열차 강도",
+     "url": "https://www.bobaedream.co.kr/view?code=best&No=1058821&vdate=",
+     "views": 2637,
+     "likes": 28,
      "comments": 0
     }
    ]
   },
   {
-   "id": "b3cc1faa34db",
+   "id": "23094dc30adb",
+   "category": "issue",
+   "source": "인벤",
+   "source_id": "inven",
+   "title": "로아 그냥 화가 많이난애들 원대 공통점이 있음..",
+   "url": "https://www.inven.co.kr/board/lostark/6271/4438074",
+   "views": 29000,
+   "likes": 116,
+   "comments": 97,
+   "time_label": "12-28",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 33935,
+   "communities": [
+    "인벤"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "34ead1be2e48",
+   "category": "deal",
+   "source": "클리앙 알뜰",
+   "source_id": "clien_deal",
+   "title": "[iOS] Mindful Body: 운동 & 트래킹 리딤",
+   "url": "https://www.clien.net/service/board/jirum/19311256",
+   "views": 8148,
+   "likes": 3,
+   "comments": 2,
+   "time_label": "2026-12-20 03:22:57",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 8268,
+   "communities": [
+    "클리앙 알뜰"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "1f2a3f7a97f4",
+   "category": "issue",
+   "source": "클리앙",
+   "source_id": "clien",
+   "title": "이재명대통령 한준호 논란 정면돌파!!",
+   "url": "https://www.clien.net/service/board/park/19316332",
+   "views": 6950,
+   "likes": 9,
+   "comments": 45,
+   "time_label": "2026-12-28 12:58:04",
+   "isNsfw": false,
+   "isPolitics": true,
+   "isSensitive": true,
+   "hotScore": 7895,
+   "communities": [
+    "클리앙"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "c1b4b193d4a7",
+   "category": "issue",
+   "source": "클리앙",
+   "source_id": "clien",
+   "title": "한국은행이 아니라 그 누구도 가기 싫습니다",
+   "url": "https://www.clien.net/service/board/park/19316233",
+   "views": 6106,
+   "likes": 25,
+   "comments": 54,
+   "time_label": "2026-12-28 09:58:22",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 7666,
+   "communities": [
+    "클리앙"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "9e73d699d571",
    "category": "issue",
    "source": "웃긴대학",
    "source_id": "humoruniv",
-   "title": "여고 앞에서 마라탕을 팔고 싶다는 루리웹 유저.jpg",
-   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437908",
-   "views": 5554,
-   "likes": 103,
-   "comments": 9,
+   "title": "그래픽카드 총판에 AS 맞기면 장애인 됨",
+   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437909",
+   "views": 5957,
+   "likes": 108,
+   "comments": 14,
    "time_label": "오늘",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 8779,
+   "hotScore": 9407,
    "communities": [
     "웃긴대학"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "6e1c3a0ec632",
+   "category": "issue",
+   "source": "웃긴대학",
+   "source_id": "humoruniv",
+   "title": "남편 덕질이 너무 심한 직장 사수.jpg",
+   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437910",
+   "views": 5086,
+   "likes": 112,
+   "comments": 0,
+   "time_label": "오늘",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 8446,
+   "communities": [
+    "웃긴대학"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "1873665c22dd",
+   "category": "issue",
+   "source": "클리앙",
+   "source_id": "clien",
+   "title": "한국은행이 그렇게나 중요한 기관이라면...",
+   "url": "https://www.clien.net/service/board/park/19316667",
+   "views": 6190,
+   "likes": 18,
+   "comments": 62,
+   "time_label": "2026-12-28 23:30:03",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 7660,
+   "communities": [
+    "클리앙"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "90d7d99d87ac",
+   "category": "issue",
+   "source": "인벤",
+   "source_id": "inven",
+   "title": "로아 동료 리셋 뭐뭐 되는지 시발 좀 봐봐",
+   "url": "https://www.inven.co.kr/board/lostark/6271/4440216",
+   "views": 30000,
+   "likes": 79,
+   "comments": 100,
+   "time_label": "12-28",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 33870,
+   "communities": [
+    "인벤"
    ],
    "crossCount": 1,
    "related": []
@@ -930,43 +969,22 @@
    "related": []
   },
   {
-   "id": "2a08768e16f6",
+   "id": "613bfcbd7da7",
    "category": "issue",
-   "source": "인벤",
-   "source_id": "inven",
-   "title": "메이플 경험치 BM은 99%이상 영원히 남일 맞는데?",
-   "url": "https://www.inven.co.kr/board/maple/5974/7613205",
-   "views": 30000,
-   "likes": 60,
-   "comments": 104,
-   "time_label": "12-28",
-   "isNsfw": false,
+   "source": "웃긴대학",
+   "source_id": "humoruniv",
+   "title": "AV배우들이 기피하는 3대 장르",
+   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437911",
+   "views": 4836,
+   "likes": 82,
+   "comments": 18,
+   "time_label": "오늘",
+   "isNsfw": true,
    "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 33360,
+   "isSensitive": true,
+   "hotScore": 7566,
    "communities": [
-    "인벤"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "c1b4b193d4a7",
-   "category": "issue",
-   "source": "클리앙",
-   "source_id": "clien",
-   "title": "한국은행이 아니라 그 누구도 가기 싫습니다",
-   "url": "https://www.clien.net/service/board/park/19316233",
-   "views": 6095,
-   "likes": 25,
-   "comments": 54,
-   "time_label": "2026-12-28 09:58:22",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 7655,
-   "communities": [
-    "클리앙"
+    "웃긴대학"
    ],
    "crossCount": 1,
    "related": []
@@ -993,122 +1011,20 @@
    "related": []
   },
   {
-   "id": "f80598ae9002",
-   "category": "issue",
-   "source": "클리앙",
-   "source_id": "clien",
-   "title": "한은 총재가 확실히 밉보이긴 했나보네요.",
-   "url": "https://www.clien.net/service/board/park/19316180",
-   "views": 6637,
-   "likes": 10,
-   "comments": 32,
-   "time_label": "2026-12-28 08:04:42",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 7417,
-   "communities": [
-    "클리앙"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "1873665c22dd",
-   "category": "issue",
-   "source": "클리앙",
-   "source_id": "clien",
-   "title": "한국은행이 그렇게나 중요한 기관이라면...",
-   "url": "https://www.clien.net/service/board/park/19316667",
-   "views": 5935,
-   "likes": 18,
-   "comments": 61,
-   "time_label": "2026-12-28 23:30:03",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 7390,
-   "communities": [
-    "클리앙"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "f2f8b7160f52",
-   "category": "issue",
-   "source": "웃긴대학",
-   "source_id": "humoruniv",
-   "title": "죽고 나서도 65년동안 일한 열차 강도",
-   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437906",
-   "views": 4926,
-   "likes": 109,
-   "comments": 12,
-   "time_label": "오늘",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 8676,
-   "communities": [
-    "웃긴대학",
-    "보배드림"
-   ],
-   "crossCount": 2,
-   "related": [
-    {
-     "source": "보배드림",
-     "title": "죽고 나서도 65년동안 일한 열차 강도",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1058821&vdate=",
-     "views": 1973,
-     "likes": 26,
-     "comments": 0
-    },
-    {
-     "source": "보배드림",
-     "title": "죽고 나서도 65년동안 일한 열차 강도",
-     "url": "https://www.bobaedream.co.kr/view?code=humor&No=235359&bm=1",
-     "views": 1973,
-     "likes": 26,
-     "comments": 0
-    }
-   ]
-  },
-  {
-   "id": "9e73d699d571",
-   "category": "issue",
-   "source": "웃긴대학",
-   "source_id": "humoruniv",
-   "title": "그래픽카드 총판에 AS 맞기면 장애인 됨",
-   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437909",
-   "views": 5135,
-   "likes": 97,
-   "comments": 14,
-   "time_label": "오늘",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 8255,
-   "communities": [
-    "웃긴대학"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
    "id": "128f48aa9278",
    "category": "deal",
    "source": "클리앙 알뜰",
    "source_id": "clien_deal",
    "title": "[Anker] 사운드코어 슬립 A20 수면용 무선 블루투스 이어폰 (86,900원)",
    "url": "https://www.clien.net/service/board/jirum/19314977",
-   "views": 7274,
+   "views": 7296,
    "likes": 0,
    "comments": 0,
    "time_label": "2026-12-25 15:58:10",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 7274,
+   "hotScore": 7296,
    "communities": [
     "클리앙 알뜰"
    ],
@@ -1116,22 +1032,178 @@
    "related": []
   },
   {
-   "id": "6e1c3a0ec632",
+   "id": "f80598ae9002",
+   "category": "issue",
+   "source": "클리앙",
+   "source_id": "clien",
+   "title": "한은 총재가 확실히 밉보이긴 했나보네요.",
+   "url": "https://www.clien.net/service/board/park/19316180",
+   "views": 6645,
+   "likes": 10,
+   "comments": 32,
+   "time_label": "2026-12-28 08:04:42",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 7425,
+   "communities": [
+    "클리앙"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "807164c1edfa",
+   "category": "deal",
+   "source": "클리앙 알뜰",
+   "source_id": "clien_deal",
+   "title": "[WearOS] YSR091 Sun Map Watch face외 일시 무료",
+   "url": "https://www.clien.net/service/board/jirum/19310888",
+   "views": 6706,
+   "likes": 2,
+   "comments": 10,
+   "time_label": "2026-12-19 11:16:56",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 6916,
+   "communities": [
+    "클리앙 알뜰"
+   ],
+   "crossCount": 1,
+   "related": [
+    {
+     "source": "클리앙 알뜰",
+     "title": "[WearOS] YSR243 Clearline Watch Face 외 일시 무료",
+     "url": "https://www.clien.net/service/board/jirum/19312003",
+     "views": 5459,
+     "likes": 2,
+     "comments": 4
+    }
+   ]
+  },
+  {
+   "id": "b3dfbd30d423",
    "category": "issue",
    "source": "웃긴대학",
    "source_id": "humoruniv",
-   "title": "남편 덕질이 너무 심한 직장 사수.jpg",
-   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437910",
-   "views": 3991,
-   "likes": 103,
-   "comments": 9,
+   "title": "역사 수업을 받고 온 듯한 아들.mp4 [4] 유물발굴 (28일)",
+   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437904",
+   "views": 5094,
+   "likes": 82,
+   "comments": 0,
    "time_label": "오늘",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 7216,
+   "hotScore": 7554,
    "communities": [
     "웃긴대학"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "f58603e19b51",
+   "category": "deal",
+   "source": "클리앙 알뜰",
+   "source_id": "clien_deal",
+   "title": "(에픽 스토어) PlateUp! 무료 (20일 새벽 1시까지)",
+   "url": "https://www.clien.net/service/board/jirum/19311148",
+   "views": 6787,
+   "likes": 1,
+   "comments": 2,
+   "time_label": "2026-12-19 20:56:41",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 6847,
+   "communities": [
+    "클리앙 알뜰"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "44d4cc388597",
+   "category": "issue",
+   "source": "웃긴대학",
+   "source_id": "humoruniv",
+   "title": "오늘 일본에서 사형 집행된 범죄자 죄목",
+   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437913",
+   "views": 4356,
+   "likes": 74,
+   "comments": 17,
+   "time_label": "오늘",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 6831,
+   "communities": [
+    "웃긴대학"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "7360fb3177da",
+   "category": "issue",
+   "source": "인벤",
+   "source_id": "inven",
+   "title": "메이플 연계 쉽다는 사람이 히어로가 어렵다고 하네",
+   "url": "https://www.inven.co.kr/board/maple/5974/7612859",
+   "views": 29000,
+   "likes": 58,
+   "comments": 99,
+   "time_label": "12-28",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 32225,
+   "communities": [
+    "인벤"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "c490d1c6ea6a",
+   "category": "issue",
+   "source": "인벤",
+   "source_id": "inven",
+   "title": "로아 사건발생 12/27 16:26",
+   "url": "https://www.inven.co.kr/board/lostark/6271/4440738",
+   "views": 29000,
+   "likes": 62,
+   "comments": 66,
+   "time_label": "12-28",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 31850,
+   "communities": [
+    "인벤"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "e9ac865b7cb7",
+   "category": "issue",
+   "source": "클리앙",
+   "source_id": "clien",
+   "title": "국짐당 정권때도 해내지 못한 업적들.jpg",
+   "url": "https://www.clien.net/service/board/park/19316364",
+   "views": 5997,
+   "likes": 9,
+   "comments": 29,
+   "time_label": "2026-12-28 13:58:56",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 6702,
+   "communities": [
+    "클리앙"
    ],
    "crossCount": 1,
    "related": []
@@ -1158,92 +1230,20 @@
    "related": []
   },
   {
-   "id": "7360fb3177da",
-   "category": "issue",
-   "source": "인벤",
-   "source_id": "inven",
-   "title": "메이플 연계 쉽다는 사람이 히어로가 어렵다고 하네",
-   "url": "https://www.inven.co.kr/board/maple/5974/7612859",
-   "views": 28000,
-   "likes": 58,
-   "comments": 99,
-   "time_label": "12-28",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 31225,
-   "communities": [
-    "인벤"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "807164c1edfa",
+   "id": "a5cd0b5bec18",
    "category": "deal",
    "source": "클리앙 알뜰",
    "source_id": "clien_deal",
-   "title": "[WearOS] YSR091 Sun Map Watch face외 일시 무료",
-   "url": "https://www.clien.net/service/board/jirum/19310888",
-   "views": 6697,
-   "likes": 2,
-   "comments": 10,
-   "time_label": "2026-12-19 11:16:56",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 6907,
-   "communities": [
-    "클리앙 알뜰"
-   ],
-   "crossCount": 1,
-   "related": [
-    {
-     "source": "클리앙 알뜰",
-     "title": "[WearOS] YSR243 Clearline Watch Face 외 일시 무료",
-     "url": "https://www.clien.net/service/board/jirum/19312003",
-     "views": 5448,
-     "likes": 2,
-     "comments": 4
-    }
-   ]
-  },
-  {
-   "id": "8f72843b9bbd",
-   "category": "issue",
-   "source": "인벤",
-   "source_id": "inven",
-   "title": "로아 천리안 유저가 말합니다",
-   "url": "https://www.inven.co.kr/board/lostark/6271/4437997",
-   "views": 26000,
-   "likes": 135,
-   "comments": 71,
-   "time_label": "12-28",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 31115,
-   "communities": [
-    "인벤"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "f58603e19b51",
-   "category": "deal",
-   "source": "클리앙 알뜰",
-   "source_id": "clien_deal",
-   "title": "(에픽 스토어) PlateUp! 무료 (20일 새벽 1시까지)",
-   "url": "https://www.clien.net/service/board/jirum/19311148",
-   "views": 6777,
+   "title": "마이카누 2027년 캘린더 (배송료만 내면 무료 배부)",
+   "url": "https://www.clien.net/service/board/jirum/19314423",
+   "views": 6749,
    "likes": 1,
-   "comments": 2,
-   "time_label": "2026-12-19 20:56:41",
+   "comments": 3,
+   "time_label": "2026-12-24 15:19:08",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 6837,
+   "hotScore": 6824,
    "communities": [
     "클리앙 알뜰"
    ],
@@ -1251,46 +1251,56 @@
    "related": []
   },
   {
-   "id": "e9ac865b7cb7",
-   "category": "issue",
-   "source": "클리앙",
-   "source_id": "clien",
-   "title": "국짐당 정권때도 해내지 못한 업적들.jpg",
-   "url": "https://www.clien.net/service/board/park/19316364",
-   "views": 5978,
-   "likes": 9,
-   "comments": 29,
-   "time_label": "2026-12-28 13:58:56",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 6683,
-   "communities": [
-    "클리앙"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "b3dfbd30d423",
+   "id": "20c66bb9f03f",
    "category": "issue",
    "source": "웃긴대학",
    "source_id": "humoruniv",
-   "title": "역사 수업을 받고 온 듯한 아들.mp4 [3] 유물발굴 (28일)",
-   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437904",
-   "views": 4643,
-   "likes": 80,
-   "comments": 0,
+   "title": "이란전쟁 요약",
+   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437912",
+   "views": 3728,
+   "likes": 91,
+   "comments": 11,
    "time_label": "오늘",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 7043,
+   "hotScore": 6623,
    "communities": [
     "웃긴대학"
    ],
    "crossCount": 1,
    "related": []
+  },
+  {
+   "id": "a7d2e670ba06",
+   "category": "deal",
+   "source": "클리앙 알뜰",
+   "source_id": "clien_deal",
+   "title": "[에픽게임즈] Sea of Stars: Sunset Edition 무료",
+   "url": "https://www.clien.net/service/board/jirum/19314707",
+   "views": 5878,
+   "likes": 9,
+   "comments": 6,
+   "time_label": "2026-12-25 01:19:23",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 6538,
+   "communities": [
+    "클리앙 알뜰",
+    "다모앙 알뜰"
+   ],
+   "crossCount": 2,
+   "related": [
+    {
+     "source": "다모앙 알뜰",
+     "title": "[에픽게임즈] Sea of Stars: Sunset Edition 무료배포",
+     "url": "https://damoang.net/economy/84840",
+     "views": 2500,
+     "likes": 14,
+     "comments": 0
+    }
+   ]
   },
   {
    "id": "c9e2d831a3ca",
@@ -1299,14 +1309,14 @@
    "source_id": "clien_use",
    "title": "가족 LLM WIKI 대시보드 두 달 차 사용기입니다!",
    "url": "https://www.clien.net/service/board/use/19312579",
-   "views": 5936,
+   "views": 5942,
    "likes": 8,
    "comments": 14,
    "time_label": "2026-12-22 09:27:36",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 6386,
+   "hotScore": 6392,
    "communities": [
     "클리앙 사용기"
    ],
@@ -1314,20 +1324,20 @@
    "related": []
   },
   {
-   "id": "a5cd0b5bec18",
+   "id": "41b068217d07",
    "category": "deal",
    "source": "클리앙 알뜰",
    "source_id": "clien_deal",
-   "title": "마이카누 2027년 캘린더 (배송료만 내면 무료 배부)",
-   "url": "https://www.clien.net/service/board/jirum/19314423",
-   "views": 6731,
-   "likes": 1,
+   "title": "(에픽 스토어) Graveyard Keeper 무료 (12/22 새벽1시까지)",
+   "url": "https://www.clien.net/service/board/jirum/19311817",
+   "views": 6241,
+   "likes": 7,
    "comments": 3,
-   "time_label": "2026-12-24 15:19:08",
+   "time_label": "2026-12-21 08:17:08",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 6806,
+   "hotScore": 6496,
    "communities": [
     "클리앙 알뜰"
    ],
@@ -1335,41 +1345,41 @@
    "related": []
   },
   {
-   "id": "beb395dded9d",
+   "id": "c47fddebe5b8",
    "category": "issue",
-   "source": "SLR클럽",
-   "source_id": "slr",
-   "title": "이 영화는 레전드로 쳐주나요? ㄷㄷㄷ",
-   "url": "https://www.slrclub.com/bbs/vx2.php?id=hot_article&no=1476735",
-   "views": 6291,
-   "likes": 1,
-   "comments": 0,
-   "time_label": "22:00:14",
+   "source": "네이트판",
+   "source_id": "pann",
+   "title": "헤어지자는 말로 결혼한 사람 4년 후기에요",
+   "url": "https://pann.nate.com/talk/375798470",
+   "views": 5919,
+   "likes": 2,
+   "comments": 11,
+   "time_label": "오늘",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 6321,
+   "hotScore": 6144,
    "communities": [
-    "SLR클럽"
+    "네이트판"
    ],
    "crossCount": 1,
    "related": []
   },
   {
-   "id": "c490d1c6ea6a",
+   "id": "59aa28a27277",
    "category": "issue",
    "source": "인벤",
    "source_id": "inven",
-   "title": "로아 사건발생 12/27 16:26",
-   "url": "https://www.inven.co.kr/board/lostark/6271/4440738",
+   "title": "로아 ㅇㅂ) 나도 몰랐는데 나 산악견인가",
+   "url": "https://www.inven.co.kr/board/lostark/6271/4441488",
    "views": 28000,
-   "likes": 62,
-   "comments": 66,
+   "likes": 86,
+   "comments": 34,
    "time_label": "12-28",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 30850,
+   "hotScore": 31090,
    "communities": [
     "인벤"
    ],
@@ -1398,35 +1408,25 @@
    "related": []
   },
   {
-   "id": "a7d2e670ba06",
-   "category": "deal",
-   "source": "클리앙 알뜰",
-   "source_id": "clien_deal",
-   "title": "[에픽게임즈] Sea of Stars: Sunset Edition 무료",
-   "url": "https://www.clien.net/service/board/jirum/19314707",
-   "views": 5858,
-   "likes": 9,
-   "comments": 6,
-   "time_label": "2026-12-25 01:19:23",
+   "id": "3f0cf027fb2f",
+   "category": "issue",
+   "source": "클리앙",
+   "source_id": "clien",
+   "title": "민주당이 대학생들을 못이기는 이유",
+   "url": "https://www.clien.net/service/board/park/19316503",
+   "views": 5328,
+   "likes": 11,
+   "comments": 21,
+   "time_label": "2026-12-28 19:02:02",
    "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 6518,
+   "isPolitics": true,
+   "isSensitive": true,
+   "hotScore": 5973,
    "communities": [
-    "클리앙 알뜰",
-    "다모앙 알뜰"
+    "클리앙"
    ],
-   "crossCount": 2,
-   "related": [
-    {
-     "source": "다모앙 알뜰",
-     "title": "[에픽게임즈] Sea of Stars: Sunset Edition 무료배포",
-     "url": "https://damoang.net/economy/84840",
-     "views": 2500,
-     "likes": 14,
-     "comments": 0
-    }
-   ]
+   "crossCount": 1,
+   "related": []
   },
   {
    "id": "50ed06096d37",
@@ -1436,99 +1436,15 @@
    "title": "로아 UFC)이건 불질러야한다 아크라시아 투어버튼 어디감?",
    "url": "https://www.inven.co.kr/board/lostark/6271/4440644",
    "views": 25000,
-   "likes": 135,
+   "likes": 137,
    "comments": 49,
    "time_label": "12-28",
    "isNsfw": true,
    "isPolitics": false,
    "isSensitive": true,
-   "hotScore": 29785,
+   "hotScore": 29845,
    "communities": [
     "인벤"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "41b068217d07",
-   "category": "deal",
-   "source": "클리앙 알뜰",
-   "source_id": "clien_deal",
-   "title": "(에픽 스토어) Graveyard Keeper 무료 (12/22 새벽1시까지)",
-   "url": "https://www.clien.net/service/board/jirum/19311817",
-   "views": 6232,
-   "likes": 7,
-   "comments": 3,
-   "time_label": "2026-12-21 08:17:08",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 6487,
-   "communities": [
-    "클리앙 알뜰"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "12276495146d",
-   "category": "issue",
-   "source": "보배드림",
-   "source_id": "bobae",
-   "title": "2028년 총선때 나 투표장 절대 안나갑니다",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058797&vdate=",
-   "views": 4745,
-   "likes": 52,
-   "comments": 0,
-   "time_label": "12/28",
-   "isNsfw": false,
-   "isPolitics": true,
-   "isSensitive": true,
-   "hotScore": 6305,
-   "communities": [
-    "보배드림"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "e9b69a60760e",
-   "category": "issue",
-   "source": "SLR클럽",
-   "source_id": "slr",
-   "title": "평행우주론.jpg",
-   "url": "https://www.slrclub.com/bbs/vx2.php?id=hot_article&no=1476730",
-   "views": 6136,
-   "likes": 4,
-   "comments": 0,
-   "time_label": "20:57:13",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 6256,
-   "communities": [
-    "SLR클럽"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "3f0cf027fb2f",
-   "category": "issue",
-   "source": "클리앙",
-   "source_id": "clien",
-   "title": "민주당이 대학생들을 못이기는 이유",
-   "url": "https://www.clien.net/service/board/park/19316503",
-   "views": 5285,
-   "likes": 11,
-   "comments": 21,
-   "time_label": "2026-12-28 19:02:02",
-   "isNsfw": false,
-   "isPolitics": true,
-   "isSensitive": true,
-   "hotScore": 5930,
-   "communities": [
-    "클리앙"
    ],
    "crossCount": 1,
    "related": []
@@ -1540,14 +1456,35 @@
    "source_id": "clien",
    "title": "토끼풀이 취재했네요 교복행진에 대해서",
    "url": "https://www.clien.net/service/board/park/19316385",
-   "views": 5094,
+   "views": 5108,
    "likes": 17,
    "comments": 20,
    "time_label": "2026-12-28 14:48:36",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 5904,
+   "hotScore": 5918,
+   "communities": [
+    "클리앙"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "46567398c920",
+   "category": "issue",
+   "source": "클리앙",
+   "source_id": "clien",
+   "title": "주변에 탄핵찬성하는분들이 많이 보입니다",
+   "url": "https://www.clien.net/service/board/park/19316389",
+   "views": 5099,
+   "likes": 11,
+   "comments": 31,
+   "time_label": "2026-12-28 14:52:45",
+   "isNsfw": false,
+   "isPolitics": true,
+   "isSensitive": true,
+   "hotScore": 5894,
    "communities": [
     "클리앙"
    ],
@@ -1561,16 +1498,105 @@
    "source_id": "clien_use",
    "title": "메타 Muse Glimmer 1.5 사용기",
    "url": "https://www.clien.net/service/board/use/19312043",
-   "views": 5693,
+   "views": 5700,
    "likes": 4,
    "comments": 4,
    "time_label": "2026-12-21 14:37:02",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 5873,
+   "hotScore": 5880,
    "communities": [
     "클리앙 사용기"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "d77b01f8433c",
+   "category": "deal",
+   "source": "클리앙 알뜰",
+   "source_id": "clien_deal",
+   "title": "(에픽 스토어) Fortune seller 무료 (12/25 새벽1시까지)",
+   "url": "https://www.clien.net/service/board/jirum/19314038",
+   "views": 5502,
+   "likes": 4,
+   "comments": 3,
+   "time_label": "2026-12-24 02:35:53",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 5667,
+   "communities": [
+    "클리앙 알뜰"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "1a7f963ecbcb",
+   "category": "deal",
+   "source": "클리앙 알뜰",
+   "source_id": "clien_deal",
+   "title": "(에픽 스토어) Deathloop 무료 (12/27 새벽1시까지)",
+   "url": "https://www.clien.net/service/board/jirum/19315207",
+   "views": 5035,
+   "likes": 4,
+   "comments": 5,
+   "time_label": "2026-12-26 01:09:11",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 5530,
+   "communities": [
+    "클리앙 알뜰",
+    "다모앙 알뜰"
+   ],
+   "crossCount": 2,
+   "related": [
+    {
+     "source": "클리앙 알뜰",
+     "title": "(에픽 스토어) Unbeatable 무료 (12/28 새벽1시까지)",
+     "url": "https://www.clien.net/service/board/jirum/19315959",
+     "views": 4258,
+     "likes": 5,
+     "comments": 3
+    },
+    {
+     "source": "다모앙 알뜰",
+     "title": "[에픽게임즈] DEATHLOOP 무료배포",
+     "url": "https://damoang.net/economy/84872",
+     "views": 1900,
+     "likes": 11,
+     "comments": 0
+    },
+    {
+     "source": "다모앙 알뜰",
+     "title": "[에픽게임즈] UNBEATABLE 무료배포",
+     "url": "https://damoang.net/economy/84908",
+     "views": 1600,
+     "likes": 12,
+     "comments": 0
+    }
+   ]
+  },
+  {
+   "id": "88e4b91b0600",
+   "category": "issue",
+   "source": "웃긴대학",
+   "source_id": "humoruniv",
+   "title": "첫눈에 반하고 10년만에 다시 첫 눈에 반한 썰",
+   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437914",
+   "views": 3146,
+   "likes": 70,
+   "comments": 11,
+   "time_label": "오늘",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 5411,
+   "communities": [
+    "웃긴대학"
    ],
    "crossCount": 1,
    "related": []
@@ -1604,120 +1630,15 @@
    "title": "메이플 칼로스 개선사항",
    "url": "https://www.inven.co.kr/board/maple/5974/7613158",
    "views": 25000,
-   "likes": 124,
+   "likes": 125,
    "comments": 59,
    "time_label": "12-28",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 29605,
+   "hotScore": 29635,
    "communities": [
     "인벤"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "46567398c920",
-   "category": "issue",
-   "source": "클리앙",
-   "source_id": "clien",
-   "title": "주변에 탄핵찬성하는분들이 많이 보입니다",
-   "url": "https://www.clien.net/service/board/park/19316389",
-   "views": 5082,
-   "likes": 11,
-   "comments": 31,
-   "time_label": "2026-12-28 14:52:45",
-   "isNsfw": false,
-   "isPolitics": true,
-   "isSensitive": true,
-   "hotScore": 5877,
-   "communities": [
-    "클리앙"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "8039159e6e09",
-   "category": "issue",
-   "source": "인벤",
-   "source_id": "inven",
-   "title": "로아 바드 넘 구린거 같지 않음?",
-   "url": "https://www.inven.co.kr/board/lostark/6271/4438791",
-   "views": 24000,
-   "likes": 62,
-   "comments": 218,
-   "time_label": "12-28",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 29130,
-   "communities": [
-    "인벤"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "c47fddebe5b8",
-   "category": "issue",
-   "source": "네이트판",
-   "source_id": "pann",
-   "title": "헤어지자는 말로 결혼한 사람 4년 후기에요",
-   "url": "https://pann.nate.com/talk/375798470",
-   "views": 5641,
-   "likes": 2,
-   "comments": 11,
-   "time_label": "오늘",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 5866,
-   "communities": [
-    "네이트판"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "613bfcbd7da7",
-   "category": "issue",
-   "source": "웃긴대학",
-   "source_id": "humoruniv",
-   "title": "AV배우들이 기피하는 3대 장르",
-   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437911",
-   "views": 3427,
-   "likes": 72,
-   "comments": 18,
-   "time_label": "오늘",
-   "isNsfw": true,
-   "isPolitics": false,
-   "isSensitive": true,
-   "hotScore": 5857,
-   "communities": [
-    "웃긴대학"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "d77b01f8433c",
-   "category": "deal",
-   "source": "클리앙 알뜰",
-   "source_id": "clien_deal",
-   "title": "(에픽 스토어) Fortune seller 무료 (12/25 새벽1시까지)",
-   "url": "https://www.clien.net/service/board/jirum/19314038",
-   "views": 5488,
-   "likes": 4,
-   "comments": 3,
-   "time_label": "2026-12-24 02:35:53",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 5653,
-   "communities": [
-    "클리앙 알뜰"
    ],
    "crossCount": 1,
    "related": []
@@ -1729,16 +1650,37 @@
    "source_id": "clien",
    "title": "마침 20대 청년과 이야기할 기회가 생겨서...",
    "url": "https://www.clien.net/service/board/park/19316346",
-   "views": 5054,
+   "views": 5074,
    "likes": 8,
    "comments": 34,
    "time_label": "2026-12-28 13:30:16",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 5804,
+   "hotScore": 5824,
    "communities": [
     "클리앙"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "36403e277ffc",
+   "category": "issue",
+   "source": "인벤",
+   "source_id": "inven",
+   "title": "메이플 ㅇㅂ)ㄷㄷ 진석이도 메 시작했네",
+   "url": "https://www.inven.co.kr/board/maple/5974/7616092",
+   "views": 27000,
+   "likes": 37,
+   "comments": 83,
+   "time_label": "12-28",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 29355,
+   "communities": [
+    "인벤"
    ],
    "crossCount": 1,
    "related": []
@@ -1750,14 +1692,14 @@
    "source_id": "clien",
    "title": "이재명 대통령님 자기 자신에게 일침.jpg",
    "url": "https://www.clien.net/service/board/park/19316160",
-   "views": 5288,
+   "views": 5297,
    "likes": 10,
    "comments": 8,
    "time_label": "2026-12-28 05:32:05",
    "isNsfw": false,
    "isPolitics": true,
    "isSensitive": true,
-   "hotScore": 5708,
+   "hotScore": 5717,
    "communities": [
     "클리앙"
    ],
@@ -1765,109 +1707,20 @@
    "related": []
   },
   {
-   "id": "1a7f963ecbcb",
-   "category": "deal",
-   "source": "클리앙 알뜰",
-   "source_id": "clien_deal",
-   "title": "(에픽 스토어) Deathloop 무료 (12/27 새벽1시까지)",
-   "url": "https://www.clien.net/service/board/jirum/19315207",
-   "views": 5022,
-   "likes": 4,
-   "comments": 5,
-   "time_label": "2026-12-26 01:09:11",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 5517,
-   "communities": [
-    "클리앙 알뜰",
-    "다모앙 알뜰"
-   ],
-   "crossCount": 2,
-   "related": [
-    {
-     "source": "클리앙 알뜰",
-     "title": "(에픽 스토어) Unbeatable 무료 (12/28 새벽1시까지)",
-     "url": "https://www.clien.net/service/board/jirum/19315959",
-     "views": 4239,
-     "likes": 5,
-     "comments": 3
-    },
-    {
-     "source": "다모앙 알뜰",
-     "title": "[에픽게임즈] DEATHLOOP 무료배포",
-     "url": "https://damoang.net/economy/84872",
-     "views": 1900,
-     "likes": 11,
-     "comments": 0
-    },
-    {
-     "source": "다모앙 알뜰",
-     "title": "[에픽게임즈] UNBEATABLE 무료배포",
-     "url": "https://damoang.net/economy/84908",
-     "views": 1600,
-     "likes": 12,
-     "comments": 0
-    }
-   ]
-  },
-  {
-   "id": "59aa28a27277",
-   "category": "issue",
-   "source": "인벤",
-   "source_id": "inven",
-   "title": "로아 ㅇㅂ) 나도 몰랐는데 나 산악견인가",
-   "url": "https://www.inven.co.kr/board/lostark/6271/4441488",
-   "views": 26000,
-   "likes": 85,
-   "comments": 34,
-   "time_label": "12-28",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 29060,
-   "communities": [
-    "인벤"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "989233d3bdbd",
-   "category": "issue",
-   "source": "SLR클럽",
-   "source_id": "slr",
-   "title": "항정살 3인분 54000원",
-   "url": "https://www.slrclub.com/bbs/vx2.php?id=hot_article&no=1476732",
-   "views": 5440,
-   "likes": 1,
-   "comments": 0,
-   "time_label": "20:59:15",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 5470,
-   "communities": [
-    "SLR클럽"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "a16ad5bba3fc",
+   "id": "78ffd23fc9d1",
    "category": "issue",
    "source": "클리앙",
    "source_id": "clien",
-   "title": "조희대탄핵 엉터리 질문에 박살나는 YTN기자",
-   "url": "https://www.clien.net/service/board/park/19316255",
-   "views": 4766,
-   "likes": 12,
-   "comments": 22,
-   "time_label": "2026-12-28 10:41:50",
+   "title": "앞으로 이재명 대통령 독한마음 먹을것 같습니다",
+   "url": "https://www.clien.net/service/board/park/19316373",
+   "views": 4813,
+   "likes": 13,
+   "comments": 18,
+   "time_label": "2026-12-28 14:23:01",
    "isNsfw": false,
    "isPolitics": true,
    "isSensitive": true,
-   "hotScore": 5456,
+   "hotScore": 5473,
    "communities": [
     "클리앙"
    ],
@@ -1881,37 +1734,16 @@
    "source_id": "clien_deal",
    "title": "[유니콘] 유니콘 프로 평생 이용권 53% 할인 27,800원",
    "url": "https://www.clien.net/service/board/jirum/19314391",
-   "views": 5404,
+   "views": 5423,
    "likes": 0,
    "comments": 2,
    "time_label": "2026-12-24 14:33:58",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 5434,
+   "hotScore": 5453,
    "communities": [
     "클리앙 알뜰"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "20c66bb9f03f",
-   "category": "issue",
-   "source": "웃긴대학",
-   "source_id": "humoruniv",
-   "title": "이란전쟁 요약",
-   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437912",
-   "views": 2769,
-   "likes": 82,
-   "comments": 11,
-   "time_label": "오늘",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 5394,
-   "communities": [
-    "웃긴대학"
    ],
    "crossCount": 1,
    "related": []
@@ -1923,79 +1755,16 @@
    "source_id": "clien_use",
    "title": "[테슬라 순정화면 삽질기 #1] 동글 없이 서랍 속 구형 갤럭시로 테슬라에 티맵 띄우는",
    "url": "https://www.clien.net/service/board/use/19313808",
-   "views": 4686,
+   "views": 4692,
    "likes": 8,
    "comments": 27,
    "time_label": "2026-12-23 20:58:54",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 5331,
+   "hotScore": 5337,
    "communities": [
     "클리앙 사용기"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "44d4cc388597",
-   "category": "issue",
-   "source": "웃긴대학",
-   "source_id": "humoruniv",
-   "title": "오늘 일본에서 사형 집행된 범죄자 죄목",
-   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437913",
-   "views": 3105,
-   "likes": 65,
-   "comments": 15,
-   "time_label": "오늘",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 5280,
-   "communities": [
-    "웃긴대학"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "78ffd23fc9d1",
-   "category": "issue",
-   "source": "클리앙",
-   "source_id": "clien",
-   "title": "앞으로 이재명 대통령 독한마음 먹을것 같습니다",
-   "url": "https://www.clien.net/service/board/park/19316373",
-   "views": 4794,
-   "likes": 13,
-   "comments": 18,
-   "time_label": "2026-12-28 14:23:01",
-   "isNsfw": false,
-   "isPolitics": true,
-   "isSensitive": true,
-   "hotScore": 5454,
-   "communities": [
-    "클리앙"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "f6cba18e1da4",
-   "category": "issue",
-   "source": "SLR클럽",
-   "source_id": "slr",
-   "title": "대통령 끝나도 받는 혜택 10가지",
-   "url": "https://www.slrclub.com/bbs/vx2.php?id=hot_article&no=1476731",
-   "views": 5263,
-   "likes": 0,
-   "comments": 0,
-   "time_label": "21:06:13",
-   "isNsfw": false,
-   "isPolitics": true,
-   "isSensitive": true,
-   "hotScore": 5263,
-   "communities": [
-    "SLR클럽"
    ],
    "crossCount": 1,
    "related": []
@@ -2007,98 +1776,16 @@
    "source_id": "clien_use",
    "title": "수면용 소형 이어버드 사운드코어 A30 사용기",
    "url": "https://www.clien.net/service/board/use/19311912",
-   "views": 4897,
+   "views": 4900,
    "likes": 1,
    "comments": 22,
    "time_label": "2026-12-21 10:48:24",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 5257,
+   "hotScore": 5260,
    "communities": [
     "클리앙 사용기"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "e11eba236a41",
-   "category": "issue",
-   "source": "클리앙 사용기",
-   "source_id": "clien_use",
-   "title": "Ultima 7 하루만에 다시만들기",
-   "url": "https://www.clien.net/service/board/use/19315889",
-   "views": 4881,
-   "likes": 3,
-   "comments": 17,
-   "time_label": "2026-12-27 16:22:33",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 5226,
-   "communities": [
-    "클리앙 사용기"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "55b78abb155d",
-   "category": "issue",
-   "source": "클리앙",
-   "source_id": "clien",
-   "title": "[속보] 與 윤리심판원, 김민석 징계 청원 '기각'",
-   "url": "https://www.clien.net/service/board/park/19316592",
-   "views": 4070,
-   "likes": 13,
-   "comments": 10,
-   "time_label": "2026-12-28 21:38:30",
-   "isNsfw": false,
-   "isPolitics": true,
-   "isSensitive": true,
-   "hotScore": 5210,
-   "communities": [
-    "클리앙",
-    "보배드림",
-    "다모앙"
-   ],
-   "crossCount": 3,
-   "related": [
-    {
-     "source": "보배드림",
-     "title": "반분신 의혹 제기' 김민석 징계청원 기각..與윤리심판원 \"명..",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1058807&vdate=",
-     "views": 300,
-     "likes": 17,
-     "comments": 0
-    },
-    {
-     "source": "다모앙",
-     "title": "민주당 윤리심판원 = 조히데 코트",
-     "url": "https://damoang.net/free/7986661",
-     "views": 197,
-     "likes": 10,
-     "comments": 0
-    }
-   ]
-  },
-  {
-   "id": "63f7fc9a8eaf",
-   "category": "issue",
-   "source": "클리앙",
-   "source_id": "clien",
-   "title": "희대는 덕수를 봐줄 수 밖에 없었나보네요.",
-   "url": "https://www.clien.net/service/board/park/19316174",
-   "views": 4362,
-   "likes": 17,
-   "comments": 20,
-   "time_label": "2026-12-28 07:39:55",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 5172,
-   "communities": [
-    "클리앙"
    ],
    "crossCount": 1,
    "related": []
@@ -2110,16 +1797,79 @@
    "source_id": "clien_deal",
    "title": "CJ ENM) 배민클럽 이용권 3개월 무료",
    "url": "https://www.clien.net/service/board/jirum/19314555",
-   "views": 5012,
+   "views": 5035,
    "likes": 0,
    "comments": 0,
    "time_label": "2026-12-24 19:32:27",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 5012,
+   "hotScore": 5035,
    "communities": [
     "클리앙 알뜰"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "ca54b779a6bd",
+   "category": "issue",
+   "source": "인벤",
+   "source_id": "inven",
+   "title": "로아 얘네들 뭐하냐 ㅋㅋㅋ",
+   "url": "https://www.inven.co.kr/board/lostark/6271/4440575",
+   "views": 25000,
+   "likes": 117,
+   "comments": 25,
+   "time_label": "12-28",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 28885,
+   "communities": [
+    "인벤"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "e11eba236a41",
+   "category": "issue",
+   "source": "클리앙 사용기",
+   "source_id": "clien_use",
+   "title": "Ultima 7 하루만에 다시만들기",
+   "url": "https://www.clien.net/service/board/use/19315889",
+   "views": 4894,
+   "likes": 3,
+   "comments": 17,
+   "time_label": "2026-12-27 16:22:33",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 5239,
+   "communities": [
+    "클리앙 사용기"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "a16ad5bba3fc",
+   "category": "issue",
+   "source": "클리앙",
+   "source_id": "clien",
+   "title": "조희대탄핵 엉터리 질문에 박살나는 YTN기자",
+   "url": "https://www.clien.net/service/board/park/19316255",
+   "views": 4773,
+   "likes": 12,
+   "comments": 22,
+   "time_label": "2026-12-28 10:41:50",
+   "isNsfw": false,
+   "isPolitics": true,
+   "isSensitive": true,
+   "hotScore": 5463,
+   "communities": [
+    "클리앙"
    ],
    "crossCount": 1,
    "related": []
@@ -2131,14 +1881,87 @@
    "source_id": "clien_deal",
    "title": "[29cm] 보스 QC 헤드폰 (199,000원)",
    "url": "https://www.clien.net/service/board/jirum/19314561",
-   "views": 4891,
+   "views": 4905,
    "likes": 1,
    "comments": 1,
    "time_label": "2026-12-24 19:52:08",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 4936,
+   "hotScore": 4950,
+   "communities": [
+    "클리앙 알뜰"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "63f7fc9a8eaf",
+   "category": "issue",
+   "source": "클리앙",
+   "source_id": "clien",
+   "title": "희대는 덕수를 봐줄 수 밖에 없었나보네요.",
+   "url": "https://www.clien.net/service/board/park/19316174",
+   "views": 4366,
+   "likes": 17,
+   "comments": 20,
+   "time_label": "2026-12-28 07:39:55",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 5176,
+   "communities": [
+    "클리앙"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "55b78abb155d",
+   "category": "issue",
+   "source": "클리앙",
+   "source_id": "clien",
+   "title": "[속보] 與 윤리심판원, 김민석 징계 청원 '기각'",
+   "url": "https://www.clien.net/service/board/park/19316592",
+   "views": 4132,
+   "likes": 13,
+   "comments": 10,
+   "time_label": "2026-12-28 21:38:30",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 4972,
+   "communities": [
+    "클리앙",
+    "보배드림"
+   ],
+   "crossCount": 2,
+   "related": [
+    {
+     "source": "보배드림",
+     "title": "반분신 의혹 제기' 김민석 징계청원 기각..與윤리심판원 \"명..",
+     "url": "https://www.bobaedream.co.kr/view?code=best&No=1058807&vdate=",
+     "views": 350,
+     "likes": 17,
+     "comments": 0
+    }
+   ]
+  },
+  {
+   "id": "686e31982685",
+   "category": "deal",
+   "source": "클리앙 알뜰",
+   "source_id": "clien_deal",
+   "title": "[WearOS] SamWatch AD Hybrid Weather 일시 무료",
+   "url": "https://www.clien.net/service/board/jirum/19313355",
+   "views": 4684,
+   "likes": 3,
+   "comments": 5,
+   "time_label": "2026-12-23 09:56:27",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 4849,
    "communities": [
     "클리앙 알뜰"
    ],
@@ -2152,58 +1975,16 @@
    "source_id": "clien_use",
    "title": "에디파이어 네오버즈 플러스 이어버드 사용기",
    "url": "https://www.clien.net/service/board/use/19310918",
-   "views": 4890,
+   "views": 4895,
    "likes": 0,
    "comments": 4,
    "time_label": "2026-12-19 12:35:17",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 4950,
+   "hotScore": 4955,
    "communities": [
     "클리앙 사용기"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "686e31982685",
-   "category": "deal",
-   "source": "클리앙 알뜰",
-   "source_id": "clien_deal",
-   "title": "[WearOS] SamWatch AD Hybrid Weather 일시 무료",
-   "url": "https://www.clien.net/service/board/jirum/19313355",
-   "views": 4671,
-   "likes": 3,
-   "comments": 5,
-   "time_label": "2026-12-23 09:56:27",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 4836,
-   "communities": [
-    "클리앙 알뜰"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "e214fa21291b",
-   "category": "issue",
-   "source": "클리앙",
-   "source_id": "clien",
-   "title": "이재명 대통령께서 분명히 한국은행은 국민 세금으로 운영된다고 하셨거든요?",
-   "url": "https://www.clien.net/service/board/park/19316322",
-   "views": 4086,
-   "likes": 10,
-   "comments": 17,
-   "time_label": "2026-12-28 12:41:14",
-   "isNsfw": false,
-   "isPolitics": true,
-   "isSensitive": true,
-   "hotScore": 4641,
-   "communities": [
-    "클리앙"
    ],
    "crossCount": 1,
    "related": []
@@ -2215,14 +1996,56 @@
    "source_id": "pann",
    "title": "시댁과의 여행문제 조언부탁드려요",
    "url": "https://pann.nate.com/talk/375798703",
-   "views": 4074,
+   "views": 4294,
    "likes": 0,
    "comments": 15,
    "time_label": "오늘",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 4299,
+   "hotScore": 4519,
+   "communities": [
+    "네이트판"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "f2493541c01e",
+   "category": "deal",
+   "source": "클리앙 알뜰",
+   "source_id": "clien_deal",
+   "title": "[WearOS] IWF Legacy Pro 일시 무료",
+   "url": "https://www.clien.net/service/board/jirum/19315336",
+   "views": 4519,
+   "likes": 3,
+   "comments": 4,
+   "time_label": "2026-12-26 12:12:31",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 4669,
+   "communities": [
+    "클리앙 알뜰"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "497d273d4516",
+   "category": "issue",
+   "source": "네이트판",
+   "source_id": "pann",
+   "title": "송가인님 은근히 체구가 엄청 작으시구나",
+   "url": "https://pann.nate.com/talk/375799066",
+   "views": 4335,
+   "likes": 3,
+   "comments": 2,
+   "time_label": "오늘",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 4455,
    "communities": [
     "네이트판"
    ],
@@ -2236,14 +2059,14 @@
    "source_id": "clien_use",
    "title": "에이서 아틀라스8 간단 사용기",
    "url": "https://www.clien.net/service/board/use/19313653",
-   "views": 4085,
+   "views": 4089,
    "likes": 0,
    "comments": 3,
    "time_label": "2026-12-23 16:35:23",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 4130,
+   "hotScore": 4134,
    "communities": [
     "클리앙 사용기"
    ],
@@ -2251,22 +2074,43 @@
    "related": []
   },
   {
-   "id": "497d273d4516",
+   "id": "e214fa21291b",
    "category": "issue",
-   "source": "네이트판",
-   "source_id": "pann",
-   "title": "송가인님 은근히 체구가 엄청 작으시구나",
-   "url": "https://pann.nate.com/talk/375799066",
-   "views": 4004,
-   "likes": 3,
-   "comments": 2,
-   "time_label": "오늘",
+   "source": "클리앙",
+   "source_id": "clien",
+   "title": "이재명 대통령께서 분명히 한국은행은 국민 세금으로 운영된다고 하셨거든요?",
+   "url": "https://www.clien.net/service/board/park/19316322",
+   "views": 4098,
+   "likes": 10,
+   "comments": 17,
+   "time_label": "2026-12-28 12:41:14",
+   "isNsfw": false,
+   "isPolitics": true,
+   "isSensitive": true,
+   "hotScore": 4653,
+   "communities": [
+    "클리앙"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "9d2d326d4ff1",
+   "category": "deal",
+   "source": "클리앙 알뜰",
+   "source_id": "clien_deal",
+   "title": "(에픽 스토어) Dungeon clawler 무료(24일 새벽 1시까지)",
+   "url": "https://www.clien.net/service/board/jirum/19313341",
+   "views": 4398,
+   "likes": 4,
+   "comments": 6,
+   "time_label": "2026-12-23 09:33:59",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 4124,
+   "hotScore": 4608,
    "communities": [
-    "네이트판"
+    "클리앙 알뜰"
    ],
    "crossCount": 1,
    "related": []
@@ -2278,14 +2122,14 @@
    "source_id": "clien",
    "title": "한장으로 긁히게만드는..",
    "url": "https://www.clien.net/service/board/park/19316514",
-   "views": 3805,
+   "views": 3851,
    "likes": 12,
    "comments": 12,
    "time_label": "2026-12-28 19:23:39",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 4345,
+   "hotScore": 4391,
    "communities": [
     "클리앙"
    ],
@@ -2299,79 +2143,16 @@
    "source_id": "clien",
    "title": "민주당 먼길 가는군요 ㅎㅎㅎ 이제 구라쳐도 되는군요 ㅎㅎ",
    "url": "https://www.clien.net/service/board/park/19316596",
-   "views": 3791,
+   "views": 3846,
    "likes": 10,
    "comments": 6,
    "time_label": "2026-12-28 21:43:19",
    "isNsfw": false,
    "isPolitics": true,
    "isSensitive": true,
-   "hotScore": 4181,
+   "hotScore": 4236,
    "communities": [
     "클리앙"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "f2493541c01e",
-   "category": "deal",
-   "source": "클리앙 알뜰",
-   "source_id": "clien_deal",
-   "title": "[WearOS] IWF Legacy Pro 일시 무료",
-   "url": "https://www.clien.net/service/board/jirum/19315336",
-   "views": 4507,
-   "likes": 3,
-   "comments": 4,
-   "time_label": "2026-12-26 12:12:31",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 4657,
-   "communities": [
-    "클리앙 알뜰"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "9d2d326d4ff1",
-   "category": "deal",
-   "source": "클리앙 알뜰",
-   "source_id": "clien_deal",
-   "title": "(에픽 스토어) Dungeon clawler 무료(24일 새벽 1시까지)",
-   "url": "https://www.clien.net/service/board/jirum/19313341",
-   "views": 4387,
-   "likes": 4,
-   "comments": 6,
-   "time_label": "2026-12-23 09:33:59",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 4597,
-   "communities": [
-    "클리앙 알뜰"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "0b78ca3d1054",
-   "category": "issue",
-   "source": "SLR클럽",
-   "source_id": "slr",
-   "title": "헌재 조희대 탄핵심판 회피거부 그대로 진행",
-   "url": "https://www.slrclub.com/bbs/vx2.php?id=hot_article&no=1476729",
-   "views": 3452,
-   "likes": 21,
-   "comments": 0,
-   "time_label": "20:06:36",
-   "isNsfw": false,
-   "isPolitics": true,
-   "isSensitive": true,
-   "hotScore": 4082,
-   "communities": [
-    "SLR클럽"
    ],
    "crossCount": 1,
    "related": []
@@ -2383,37 +2164,16 @@
    "source_id": "clien_deal",
    "title": "[네이버] 동원 미트볼 1kg (4,200원)",
    "url": "https://www.clien.net/service/board/jirum/19316390",
-   "views": 4325,
+   "views": 4473,
    "likes": 1,
    "comments": 2,
    "time_label": "2026-12-28 15:01:45",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 4385,
+   "hotScore": 4533,
    "communities": [
     "클리앙 알뜰"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "40fe820c15c0",
-   "category": "issue",
-   "source": "클리앙",
-   "source_id": "clien",
-   "title": "청소년 교복 행진, 차량에서 물품 지원받아",
-   "url": "https://www.clien.net/service/board/park/19316265",
-   "views": 3350,
-   "likes": 8,
-   "comments": 30,
-   "time_label": "2026-12-28 11:08:11",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 4040,
-   "communities": [
-    "클리앙"
    ],
    "crossCount": 1,
    "related": []
@@ -2425,14 +2185,14 @@
    "source_id": "slr",
    "title": "일반인은 이제 제대로된 ai 못쓰겠네요.",
    "url": "https://www.slrclub.com/bbs/vx2.php?id=hot_article&no=1476739",
-   "views": 3781,
+   "views": 3920,
    "likes": 3,
    "comments": 0,
    "time_label": "23:32:26",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 3871,
+   "hotScore": 4010,
    "communities": [
     "SLR클럽"
    ],
@@ -2440,85 +2200,22 @@
    "related": []
   },
   {
-   "id": "874197e17571",
+   "id": "522dd8156d81",
    "category": "issue",
-   "source": "클리앙 사용기",
-   "source_id": "clien_use",
-   "title": "GTA6 엔딩 후기 (스포무)",
-   "url": "https://www.clien.net/service/board/use/19314368",
-   "views": 3651,
-   "likes": 0,
-   "comments": 7,
-   "time_label": "2026-12-24 14:09:41",
+   "source": "웃긴대학",
+   "source_id": "humoruniv",
+   "title": "긴급속보) 미국 쿠바침공 시작",
+   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437915",
+   "views": 2087,
+   "likes": 48,
+   "comments": 19,
+   "time_label": "오늘",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 3756,
+   "hotScore": 3812,
    "communities": [
-    "클리앙 사용기"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "d11618da80e2",
-   "category": "issue",
-   "source": "클리앙 사용기",
-   "source_id": "clien_use",
-   "title": "구글 AI PRO + 유튜브 프리미엄 29,000원에 이용하기",
-   "url": "https://www.clien.net/service/board/use/19316147",
-   "views": 3434,
-   "likes": 1,
-   "comments": 0,
-   "time_label": "2026-12-28 01:46:22",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 3464,
-   "communities": [
-    "클리앙 사용기"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "e03a75397b65",
-   "category": "issue",
-   "source": "클리앙",
-   "source_id": "clien",
-   "title": "대법원장은 누가 견제를 하는가? 법원행정처장에게 묻다",
-   "url": "https://www.clien.net/service/board/park/19316342",
-   "views": 3122,
-   "likes": 19,
-   "comments": 16,
-   "time_label": "2026-12-28 13:23:39",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 3932,
-   "communities": [
-    "클리앙"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "8b8972972245",
-   "category": "issue",
-   "source": "클리앙",
-   "source_id": "clien",
-   "title": "주어가 없다는거군요 ㅎㅎ 참 개가 웃겠네요",
-   "url": "https://www.clien.net/service/board/park/19316639",
-   "views": 3350,
-   "likes": 12,
-   "comments": 11,
-   "time_label": "2026-12-28 22:36:38",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 3875,
-   "communities": [
-    "클리앙"
+    "웃긴대학"
    ],
    "crossCount": 1,
    "related": []
@@ -2530,14 +2227,14 @@
    "source_id": "clien_deal",
    "title": "[WearOS] Ballozi IGNYT - Hybrid Face 일시 무료",
    "url": "https://www.clien.net/service/board/jirum/19314742",
-   "views": 3752,
+   "views": 3763,
    "likes": 3,
    "comments": 10,
    "time_label": "2026-12-25 06:58:41",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 3992,
+   "hotScore": 4003,
    "communities": [
     "클리앙 알뜰"
    ],
@@ -2545,22 +2242,22 @@
    "related": []
   },
   {
-   "id": "59e4e4c2c173",
-   "category": "deal",
-   "source": "클리앙 알뜰",
-   "source_id": "clien_deal",
-   "title": "(에픽 스토어) Monument valley 3 무료 (12/29 새벽1시까지)",
-   "url": "https://www.clien.net/service/board/jirum/19316150",
-   "views": 3750,
-   "likes": 4,
-   "comments": 6,
-   "time_label": "2026-12-28 02:46:00",
+   "id": "874197e17571",
+   "category": "issue",
+   "source": "클리앙 사용기",
+   "source_id": "clien_use",
+   "title": "GTA6 엔딩 후기 (스포무)",
+   "url": "https://www.clien.net/service/board/use/19314368",
+   "views": 3658,
+   "likes": 0,
+   "comments": 7,
+   "time_label": "2026-12-24 14:09:41",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 3960,
+   "hotScore": 3763,
    "communities": [
-    "클리앙 알뜰"
+    "클리앙 사용기"
    ],
    "crossCount": 1,
    "related": []
@@ -2572,14 +2269,14 @@
    "source_id": "bobae",
    "title": "김민석 징계 기각 미췬 쓰래기당",
    "url": "https://www.bobaedream.co.kr/view?code=best&No=1058803&vdate=",
-   "views": 2423,
+   "views": 2697,
    "likes": 30,
    "comments": 0,
    "time_label": "12/28",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 3323,
+   "hotScore": 3597,
    "communities": [
     "보배드림"
    ],
@@ -2587,43 +2284,106 @@
    "related": []
   },
   {
-   "id": "88e4b91b0600",
+   "id": "40fe820c15c0",
    "category": "issue",
-   "source": "웃긴대학",
-   "source_id": "humoruniv",
-   "title": "첫눈에 반하고 10년만에 다시 첫 눈에 반한 썰",
-   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437914",
-   "views": 1712,
-   "likes": 48,
-   "comments": 11,
-   "time_label": "오늘",
+   "source": "클리앙",
+   "source_id": "clien",
+   "title": "청소년 교복 행진, 차량에서 물품 지원받아",
+   "url": "https://www.clien.net/service/board/park/19316265",
+   "views": 3361,
+   "likes": 8,
+   "comments": 30,
+   "time_label": "2026-12-28 11:08:11",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 3317,
+   "hotScore": 4051,
    "communities": [
-    "웃긴대학"
+    "클리앙"
    ],
    "crossCount": 1,
    "related": []
   },
   {
-   "id": "555166bb060d",
-   "category": "issue",
-   "source": "클리앙",
-   "source_id": "clien",
-   "title": "요즘 클리앙에 날선 분들이 많군요",
-   "url": "https://www.clien.net/service/board/park/19316571",
-   "views": 3091,
-   "likes": 17,
-   "comments": 17,
-   "time_label": "2026-12-28 21:02:11",
+   "id": "59e4e4c2c173",
+   "category": "deal",
+   "source": "클리앙 알뜰",
+   "source_id": "clien_deal",
+   "title": "(에픽 스토어) Monument valley 3 무료 (12/29 새벽1시까지)",
+   "url": "https://www.clien.net/service/board/jirum/19316150",
+   "views": 3774,
+   "likes": 4,
+   "comments": 6,
+   "time_label": "2026-12-28 02:46:00",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 3856,
+   "hotScore": 3984,
+   "communities": [
+    "클리앙 알뜰"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "8b8972972245",
+   "category": "issue",
+   "source": "클리앙",
+   "source_id": "clien",
+   "title": "주어가 없다는거군요 ㅎㅎ 참 개가 웃겠네요",
+   "url": "https://www.clien.net/service/board/park/19316639",
+   "views": 3463,
+   "likes": 12,
+   "comments": 11,
+   "time_label": "2026-12-28 22:36:38",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 3988,
    "communities": [
     "클리앙"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "e03a75397b65",
+   "category": "issue",
+   "source": "클리앙",
+   "source_id": "clien",
+   "title": "대법원장은 누가 견제를 하는가? 법원행정처장에게 묻다",
+   "url": "https://www.clien.net/service/board/park/19316342",
+   "views": 3133,
+   "likes": 19,
+   "comments": 16,
+   "time_label": "2026-12-28 13:23:39",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 3943,
+   "communities": [
+    "클리앙"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "d11618da80e2",
+   "category": "issue",
+   "source": "클리앙 사용기",
+   "source_id": "clien_use",
+   "title": "구글 AI PRO + 유튜브 프리미엄 29,000원에 이용하기",
+   "url": "https://www.clien.net/service/board/use/19316147",
+   "views": 3461,
+   "likes": 1,
+   "comments": 0,
+   "time_label": "2026-12-28 01:46:22",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 3491,
+   "communities": [
+    "클리앙 사용기"
    ],
    "crossCount": 1,
    "related": []
@@ -2635,16 +2395,88 @@
    "source_id": "slr",
    "title": "자율주행 회피 딸깍",
    "url": "https://www.slrclub.com/bbs/vx2.php?id=hot_article&no=1476741",
-   "views": 3240,
+   "views": 3427,
    "likes": 1,
    "comments": 0,
    "time_label": "23:49:35",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 3270,
+   "hotScore": 3457,
    "communities": [
     "SLR클럽"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "8e93fad7ed4a",
+   "category": "issue",
+   "source": "보배드림",
+   "source_id": "bobae",
+   "title": "건설현장 파파라치",
+   "url": "https://www.bobaedream.co.kr/view?code=humor&No=235348&bm=1",
+   "views": 2836,
+   "likes": 15,
+   "comments": 0,
+   "time_label": "12/28",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 3286,
+   "communities": [
+    "보배드림"
+   ],
+   "crossCount": 1,
+   "related": [
+    {
+     "source": "보배드림",
+     "title": "건설현장 파파라치",
+     "url": "https://www.bobaedream.co.kr/view?code=best&No=1058842&vdate=",
+     "views": 2834,
+     "likes": 15,
+     "comments": 0
+    }
+   ]
+  },
+  {
+   "id": "b597781398df",
+   "category": "issue",
+   "source": "네이트판",
+   "source_id": "pann",
+   "title": "뭔지알것같다.",
+   "url": "https://pann.nate.com/talk/375799064",
+   "views": 2413,
+   "likes": 25,
+   "comments": 8,
+   "time_label": "오늘",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 3283,
+   "communities": [
+    "네이트판"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "73e513762866",
+   "category": "issue",
+   "source": "보배드림",
+   "source_id": "bobae",
+   "title": "친일파들 좆됐다.",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058822&vdate=",
+   "views": 2232,
+   "likes": 34,
+   "comments": 0,
+   "time_label": "01:16",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 3252,
+   "communities": [
+    "보배드림"
    ],
    "crossCount": 1,
    "related": []
@@ -2656,14 +2488,14 @@
    "source_id": "clien_use",
    "title": "XBOX Nano Controller 사용기",
    "url": "https://www.clien.net/service/board/use/19315660",
-   "views": 3042,
+   "views": 3054,
    "likes": 0,
    "comments": 12,
    "time_label": "2026-12-27 05:16:39",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 3222,
+   "hotScore": 3234,
    "communities": [
     "클리앙 사용기"
    ],
@@ -2671,25 +2503,56 @@
    "related": []
   },
   {
-   "id": "b597781398df",
+   "id": "555166bb060d",
    "category": "issue",
-   "source": "네이트판",
-   "source_id": "pann",
-   "title": "뭔지알것같다.",
-   "url": "https://pann.nate.com/talk/375799064",
-   "views": 2310,
-   "likes": 25,
-   "comments": 8,
-   "time_label": "오늘",
+   "source": "클리앙",
+   "source_id": "clien",
+   "title": "요즘 클리앙에 날선 분들이 많군요",
+   "url": "https://www.clien.net/service/board/park/19316571",
+   "views": 3126,
+   "likes": 17,
+   "comments": 17,
+   "time_label": "2026-12-28 21:02:11",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 3180,
+   "hotScore": 3891,
    "communities": [
-    "네이트판"
+    "클리앙"
    ],
    "crossCount": 1,
    "related": []
+  },
+  {
+   "id": "08b8e15f8350",
+   "category": "issue",
+   "source": "보배드림",
+   "source_id": "bobae",
+   "title": "국회 측 \"'조희대-한덕수 오찬 제보' 진위 확인…차량 자료..",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058823&vdate=",
+   "views": 1884,
+   "likes": 34,
+   "comments": 0,
+   "time_label": "01:37",
+   "isNsfw": false,
+   "isPolitics": true,
+   "isSensitive": true,
+   "hotScore": 3204,
+   "communities": [
+    "보배드림",
+    "다모앙"
+   ],
+   "crossCount": 2,
+   "related": [
+    {
+     "source": "다모앙",
+     "title": "(sbs단독)이재명 공선법 파기환송 전 조희대-한덕수 오찬 의혹, 민주당 진위확인 자료요청 및 타임라인 리마인드",
+     "url": "https://damoang.net/free/7986848",
+     "views": 459,
+     "likes": 6,
+     "comments": 0
+    }
+   ]
   },
   {
    "id": "1fd8fc430dff",
@@ -2698,14 +2561,14 @@
    "source_id": "clien",
    "title": "조희대 측 떨고 있다",
    "url": "https://www.clien.net/service/board/park/19316620",
-   "views": 3278,
+   "views": 3341,
    "likes": 9,
    "comments": 5,
    "time_label": "2026-12-28 22:11:04",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 3623,
+   "hotScore": 3686,
    "communities": [
     "클리앙"
    ],
@@ -2719,16 +2582,79 @@
    "source_id": "clien",
    "title": "국힘성향 시위를 그렇게 포장하고 싶으신 분들이 많네요 ㅎㅎ",
    "url": "https://www.clien.net/service/board/park/19316283",
-   "views": 2823,
+   "views": 2834,
    "likes": 12,
    "comments": 27,
    "time_label": "2026-12-28 11:40:45",
    "isNsfw": false,
    "isPolitics": true,
    "isSensitive": true,
-   "hotScore": 3588,
+   "hotScore": 3599,
    "communities": [
     "클리앙"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "bf1a65ede7e5",
+   "category": "issue",
+   "source": "웃긴대학",
+   "source_id": "humoruniv",
+   "title": "투니버스 만우절 장난.jpg",
+   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437918",
+   "views": 1762,
+   "likes": 43,
+   "comments": 7,
+   "time_label": "오늘",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 3157,
+   "communities": [
+    "웃긴대학"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "4ff8a86fcdd8",
+   "category": "issue",
+   "source": "웃긴대학",
+   "source_id": "humoruniv",
+   "title": "ai한테 얼평 받았다......",
+   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437917",
+   "views": 1363,
+   "likes": 44,
+   "comments": 28,
+   "time_label": "오늘",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 3103,
+   "communities": [
+    "웃긴대학"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "9e260f8f8f53",
+   "category": "issue",
+   "source": "보배드림",
+   "source_id": "bobae",
+   "title": "헌재: ㅇㅇㅈ까",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058829&vdate=",
+   "views": 2096,
+   "likes": 35,
+   "comments": 0,
+   "time_label": "01:32",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 3146,
+   "communities": [
+    "보배드림"
    ],
    "crossCount": 1,
    "related": []
@@ -2740,14 +2666,14 @@
    "source_id": "clien_use",
    "title": "[가난한 개발자]RTX 3060 12GB x 2장, 맥미니 M4 Pro 24GB 에서 로컬 LLM 코딩 에이전",
    "url": "https://www.clien.net/service/board/use/19314925",
-   "views": 2811,
+   "views": 2818,
    "likes": 1,
    "comments": 17,
    "time_label": "2026-12-25 13:59:11",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 3096,
+   "hotScore": 3103,
    "communities": [
     "클리앙 사용기"
    ],
@@ -2755,43 +2681,22 @@
    "related": []
   },
   {
-   "id": "d15476c7bfd6",
+   "id": "f628fa62f415",
    "category": "issue",
-   "source": "SLR클럽",
-   "source_id": "slr",
-   "title": "ㅋㅋㅋㅋㅋ 아 진짜...",
-   "url": "https://www.slrclub.com/bbs/vx2.php?id=hot_article&no=1476733",
-   "views": 2949,
-   "likes": 1,
-   "comments": 0,
-   "time_label": "21:09:05",
+   "source": "네이트판",
+   "source_id": "pann",
+   "title": "설현이 ㄹㅇ 자연미인이지",
+   "url": "https://pann.nate.com/talk/375799083",
+   "views": 2666,
+   "likes": 11,
+   "comments": 6,
+   "time_label": "오늘",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 2979,
+   "hotScore": 3086,
    "communities": [
-    "SLR클럽"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "a67be55963e0",
-   "category": "issue",
-   "source": "SLR클럽",
-   "source_id": "slr",
-   "title": "미국 놈들 또 시작이군요!",
-   "url": "https://www.slrclub.com/bbs/vx2.php?id=hot_article&no=1476728",
-   "views": 2924,
-   "likes": 1,
-   "comments": 0,
-   "time_label": "20:42:47",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 2954,
-   "communities": [
-    "SLR클럽"
+    "네이트판"
    ],
    "crossCount": 1,
    "related": []
@@ -2803,14 +2708,14 @@
    "source_id": "bobae",
    "title": "세계 최고의 건설회사 순위",
    "url": "https://www.bobaedream.co.kr/view?code=humor&No=235346&bm=1",
-   "views": 2627,
+   "views": 2770,
    "likes": 8,
    "comments": 0,
    "time_label": "12/28",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 2867,
+   "hotScore": 3010,
    "communities": [
     "보배드림"
    ],
@@ -2824,16 +2729,37 @@
    "source_id": "clien",
    "title": "이재명 대통령 독재 애기하는 국짐당에게 일침.jpg",
    "url": "https://www.clien.net/service/board/park/19316327",
-   "views": 2726,
+   "views": 2733,
    "likes": 11,
    "comments": 9,
    "time_label": "2026-12-28 12:50:53",
    "isNsfw": false,
    "isPolitics": true,
    "isSensitive": true,
-   "hotScore": 3191,
+   "hotScore": 3198,
    "communities": [
     "클리앙"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "b5ae28e09e6a",
+   "category": "issue",
+   "source": "보배드림",
+   "source_id": "bobae",
+   "title": "전기장판 진동이 느껴질때",
+   "url": "https://www.bobaedream.co.kr/view?code=humor&No=235347&bm=1",
+   "views": 2655,
+   "likes": 9,
+   "comments": 0,
+   "time_label": "12/28",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 2925,
+   "communities": [
+    "보배드림"
    ],
    "crossCount": 1,
    "related": []
@@ -2845,14 +2771,14 @@
    "source_id": "clien_use",
    "title": "곧 사라지는 고향 동네를 클로드와 3D로 만든 사용기 - 우리 동네 골목 프로젝트?",
    "url": "https://www.clien.net/service/board/use/19315758",
-   "views": 2486,
+   "views": 2494,
    "likes": 6,
    "comments": 11,
    "time_label": "2026-12-27 11:45:12",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 2831,
+   "hotScore": 2839,
    "communities": [
     "클리앙 사용기"
    ],
@@ -2860,50 +2786,41 @@
    "related": []
   },
   {
-   "id": "fb1fe6bc4989",
-   "category": "issue",
-   "source": "보배드림",
-   "source_id": "bobae",
-   "title": "건설현장 파파라치",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058842&vdate=",
-   "views": 2296,
-   "likes": 16,
-   "comments": 0,
-   "time_label": "12/28",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 2776,
-   "communities": [
-    "보배드림"
-   ],
-   "crossCount": 1,
-   "related": [
-    {
-     "source": "보배드림",
-     "title": "건설현장 파파라치",
-     "url": "https://www.bobaedream.co.kr/view?code=humor&No=235348&bm=1",
-     "views": 2297,
-     "likes": 15,
-     "comments": 0
-    }
-   ]
-  },
-  {
-   "id": "0c76a6a7d566",
+   "id": "4044453ba67c",
    "category": "issue",
    "source": "네이트판",
    "source_id": "pann",
-   "title": "더보이즈 에릭, 1월 21일 솔로 데뷔 확정 [공식]",
-   "url": "https://pann.nate.com/talk/375798688",
-   "views": 2594,
-   "likes": 4,
-   "comments": 3,
+   "title": "와 장원영은 팬들도 예쁘네",
+   "url": "https://pann.nate.com/talk/375799178",
+   "views": 2581,
+   "likes": 3,
+   "comments": 11,
    "time_label": "오늘",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 2759,
+   "hotScore": 2836,
+   "communities": [
+    "네이트판"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "98952100454b",
+   "category": "issue",
+   "source": "네이트판",
+   "source_id": "pann",
+   "title": "내가 조금 느려요",
+   "url": "https://pann.nate.com/talk/375799640",
+   "views": 1766,
+   "likes": 27,
+   "comments": 17,
+   "time_label": "오늘",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 2831,
    "communities": [
     "네이트판"
    ],
@@ -2917,16 +2834,37 @@
    "source_id": "clien_use",
    "title": "QWEN4 + GLIMMER1.5 테스트 및 세팅에 대해",
    "url": "https://www.clien.net/service/board/use/19316131",
-   "views": 2631,
+   "views": 2639,
    "likes": 3,
    "comments": 2,
    "time_label": "2026-12-28 00:03:58",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 2751,
+   "hotScore": 2759,
    "communities": [
     "클리앙 사용기"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "2fa5eb29368c",
+   "category": "issue",
+   "source": "보배드림",
+   "source_id": "bobae",
+   "title": "청산하지 못한 더러운 역사",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058810&vdate=",
+   "views": 1888,
+   "likes": 31,
+   "comments": 0,
+   "time_label": "01:16",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 2818,
+   "communities": [
+    "보배드림"
    ],
    "crossCount": 1,
    "related": []
@@ -2953,64 +2891,74 @@
    "related": []
   },
   {
-   "id": "b5ae28e09e6a",
+   "id": "0c76a6a7d566",
+   "category": "issue",
+   "source": "네이트판",
+   "source_id": "pann",
+   "title": "더보이즈 에릭, 1월 21일 솔로 데뷔 확정 [공식]",
+   "url": "https://pann.nate.com/talk/375798688",
+   "views": 2625,
+   "likes": 4,
+   "comments": 3,
+   "time_label": "오늘",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 2790,
+   "communities": [
+    "네이트판"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "1a19c6d69c6f",
+   "category": "issue",
+   "source": "SLR클럽",
+   "source_id": "slr",
+   "title": "민주당은 그동안 뭐 했길래",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=hot_article&no=1476740",
+   "views": 2104,
+   "likes": 8,
+   "comments": 0,
+   "time_label": "23:15:09",
+   "isNsfw": false,
+   "isPolitics": true,
+   "isSensitive": true,
+   "hotScore": 2644,
+   "communities": [
+    "SLR클럽",
+    "다모앙"
+   ],
+   "crossCount": 2,
+   "related": [
+    {
+     "source": "다모앙",
+     "title": "민주당은 법원 판결 비판할 자격을 상실했습니다.",
+     "url": "https://damoang.net/free/7986820",
+     "views": 344,
+     "likes": 12,
+     "comments": 0
+    }
+   ]
+  },
+  {
+   "id": "e2fa610c0fc0",
    "category": "issue",
    "source": "보배드림",
    "source_id": "bobae",
-   "title": "전기장판 진동이 느껴질때",
-   "url": "https://www.bobaedream.co.kr/view?code=humor&No=235347&bm=1",
-   "views": 2516,
-   "likes": 7,
+   "title": "와인 발주를 잘못한 편의점 점주 친구",
+   "url": "https://www.bobaedream.co.kr/view?code=humor&No=235349&bm=1",
+   "views": 2300,
+   "likes": 9,
    "comments": 0,
    "time_label": "12/28",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 2726,
+   "hotScore": 2570,
    "communities": [
     "보배드림"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "761cf9832fda",
-   "category": "issue",
-   "source": "네이트판",
-   "source_id": "pann",
-   "title": "이루어질수 없는",
-   "url": "https://pann.nate.com/talk/375799067",
-   "views": 1720,
-   "likes": 28,
-   "comments": 5,
-   "time_label": "오늘",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 2635,
-   "communities": [
-    "네이트판"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "f628fa62f415",
-   "category": "issue",
-   "source": "네이트판",
-   "source_id": "pann",
-   "title": "설현이 ㄹㅇ 자연미인이지",
-   "url": "https://pann.nate.com/talk/375799083",
-   "views": 2141,
-   "likes": 11,
-   "comments": 6,
-   "time_label": "오늘",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 2561,
-   "communities": [
-    "네이트판"
    ],
    "crossCount": 1,
    "related": []
@@ -3037,37 +2985,6 @@
    "related": []
   },
   {
-   "id": "08b8e15f8350",
-   "category": "issue",
-   "source": "보배드림",
-   "source_id": "bobae",
-   "title": "국회 측 \"'조희대-한덕수 오찬 제보' 진위 확인…차량 자료..",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058823&vdate=",
-   "views": 1256,
-   "likes": 31,
-   "comments": 0,
-   "time_label": "01:37",
-   "isNsfw": false,
-   "isPolitics": true,
-   "isSensitive": true,
-   "hotScore": 2486,
-   "communities": [
-    "보배드림",
-    "다모앙"
-   ],
-   "crossCount": 2,
-   "related": [
-    {
-     "source": "다모앙",
-     "title": "(sbs단독)이재명 공선법 파기환송 전 조희대-한덕수 오찬 의혹, 민주당 진위확인 자료요청 및 타임라인 리마인드",
-     "url": "https://damoang.net/free/7986848",
-     "views": 287,
-     "likes": 4,
-     "comments": 0
-    }
-   ]
-  },
-  {
    "id": "d36f21915441",
    "category": "deal",
    "source": "다모앙 알뜰",
@@ -3089,51 +3006,20 @@
    "related": []
   },
   {
-   "id": "1a19c6d69c6f",
-   "category": "issue",
-   "source": "SLR클럽",
-   "source_id": "slr",
-   "title": "민주당은 그동안 뭐 했길래",
-   "url": "https://www.slrclub.com/bbs/vx2.php?id=hot_article&no=1476740",
-   "views": 1922,
-   "likes": 8,
-   "comments": 0,
-   "time_label": "23:15:09",
-   "isNsfw": false,
-   "isPolitics": true,
-   "isSensitive": true,
-   "hotScore": 2462,
-   "communities": [
-    "SLR클럽",
-    "다모앙"
-   ],
-   "crossCount": 2,
-   "related": [
-    {
-     "source": "다모앙",
-     "title": "민주당은 법원 판결 비판할 자격을 상실했습니다.",
-     "url": "https://damoang.net/free/7986820",
-     "views": 277,
-     "likes": 10,
-     "comments": 0
-    }
-   ]
-  },
-  {
-   "id": "98952100454b",
+   "id": "734f267b76cf",
    "category": "issue",
    "source": "네이트판",
    "source_id": "pann",
-   "title": "내가 조금 느려요",
-   "url": "https://pann.nate.com/talk/375799640",
-   "views": 1452,
-   "likes": 27,
-   "comments": 17,
+   "title": "사주에서 태어난 시간보다 중요한것",
+   "url": "https://pann.nate.com/talk/375799074",
+   "views": 2603,
+   "likes": 5,
+   "comments": 1,
    "time_label": "오늘",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 2517,
+   "hotScore": 2768,
    "communities": [
     "네이트판"
    ],
@@ -3141,20 +3027,71 @@
    "related": []
   },
   {
-   "id": "73e513762866",
+   "id": "761cf9832fda",
    "category": "issue",
-   "source": "보배드림",
-   "source_id": "bobae",
-   "title": "친일파들 좆됐다.",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058822&vdate=",
-   "views": 1584,
-   "likes": 29,
-   "comments": 0,
-   "time_label": "01:16",
+   "source": "네이트판",
+   "source_id": "pann",
+   "title": "이루어질수 없는",
+   "url": "https://pann.nate.com/talk/375799067",
+   "views": 1814,
+   "likes": 28,
+   "comments": 5,
+   "time_label": "오늘",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 2454,
+   "hotScore": 2729,
+   "communities": [
+    "네이트판"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "32b4f044d2a8",
+   "category": "issue",
+   "source": "보배드림",
+   "source_id": "bobae",
+   "title": "대구에서 촉법 동물이라 잡으면 경찰서에서 잡아 간다는 ..",
+   "url": "https://www.bobaedream.co.kr/view?code=humor&No=235351&bm=1",
+   "views": 1799,
+   "likes": 21,
+   "comments": 0,
+   "time_label": "12/28",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 2429,
+   "communities": [
+    "보배드림"
+   ],
+   "crossCount": 1,
+   "related": [
+    {
+     "source": "보배드림",
+     "title": "대구에서 촉법 동물이라 잡으면 경찰서에서 잡아 간다는 길냥이..",
+     "url": "https://www.bobaedream.co.kr/view?code=best&No=1058839&vdate=",
+     "views": 1797,
+     "likes": 21,
+     "comments": 0
+    }
+   ]
+  },
+  {
+   "id": "f7a5d4f13f39",
+   "category": "issue",
+   "source": "보배드림",
+   "source_id": "bobae",
+   "title": "매불쇼 최욱에게 보낸 문자",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058811&vdate=",
+   "views": 1824,
+   "likes": 20,
+   "comments": 0,
+   "time_label": "00:18",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 2424,
    "communities": [
     "보배드림"
    ],
@@ -3168,37 +3105,16 @@
    "source_id": "clien_use",
    "title": "중국 여행 후기",
    "url": "https://www.clien.net/service/board/use/19315338",
-   "views": 2224,
+   "views": 2231,
    "likes": 0,
    "comments": 11,
    "time_label": "2026-12-26 12:18:02",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 2389,
+   "hotScore": 2396,
    "communities": [
     "클리앙 사용기"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "e2fa610c0fc0",
-   "category": "issue",
-   "source": "보배드림",
-   "source_id": "bobae",
-   "title": "와인 발주를 잘못한 편의점 점주 친구",
-   "url": "https://www.bobaedream.co.kr/view?code=humor&No=235349&bm=1",
-   "views": 2168,
-   "likes": 7,
-   "comments": 0,
-   "time_label": "12/28",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 2378,
-   "communities": [
-    "보배드림"
    ],
    "crossCount": 1,
    "related": []
@@ -3210,79 +3126,16 @@
    "source_id": "pann",
    "title": "대기업 재벌가 거주지 지역",
    "url": "https://pann.nate.com/talk/375799070",
-   "views": 2440,
+   "views": 2526,
    "likes": 2,
    "comments": 1,
    "time_label": "오늘",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 2515,
+   "hotScore": 2601,
    "communities": [
     "네이트판"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "734f267b76cf",
-   "category": "issue",
-   "source": "네이트판",
-   "source_id": "pann",
-   "title": "사주에서 태어난 시간보다 중요한것",
-   "url": "https://pann.nate.com/talk/375799074",
-   "views": 2315,
-   "likes": 5,
-   "comments": 1,
-   "time_label": "오늘",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 2480,
-   "communities": [
-    "네이트판"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "207bb8f06027",
-   "category": "issue",
-   "source": "클리앙 사용기",
-   "source_id": "clien_use",
-   "title": "용담 섬바위 노지캠핑｜핑클 캠핑클럽 촬영지에서 동생과 함께한 1박 2일",
-   "url": "https://www.clien.net/service/board/use/19313080",
-   "views": 2211,
-   "likes": 1,
-   "comments": 6,
-   "time_label": "2026-12-22 21:28:42",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 2331,
-   "communities": [
-    "클리앙 사용기"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "9e260f8f8f53",
-   "category": "issue",
-   "source": "보배드림",
-   "source_id": "bobae",
-   "title": "헌재: ㅇㅇㅈ까",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058829&vdate=",
-   "views": 1401,
-   "likes": 31,
-   "comments": 0,
-   "time_label": "01:32",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 2331,
-   "communities": [
-    "보배드림"
    ],
    "crossCount": 1,
    "related": []
@@ -3294,16 +3147,100 @@
    "source_id": "slr",
    "title": "정치 역사는 반복",
    "url": "https://www.slrclub.com/bbs/vx2.php?id=hot_article&no=1476738",
-   "views": 2177,
+   "views": 2315,
    "likes": 2,
    "comments": 0,
    "time_label": "23:27:42",
    "isNsfw": false,
    "isPolitics": true,
    "isSensitive": true,
-   "hotScore": 2237,
+   "hotScore": 2375,
    "communities": [
     "SLR클럽"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "1e903e940dfb",
+   "category": "issue",
+   "source": "보배드림",
+   "source_id": "bobae",
+   "title": "펌) 오늘 마약기사보고 생각난 사건",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058830&vdate=",
+   "views": 1673,
+   "likes": 24,
+   "comments": 0,
+   "time_label": "01:27",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 2393,
+   "communities": [
+    "보배드림"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "207bb8f06027",
+   "category": "issue",
+   "source": "클리앙 사용기",
+   "source_id": "clien_use",
+   "title": "용담 섬바위 노지캠핑｜핑클 캠핑클럽 촬영지에서 동생과 함께한 1박 2일",
+   "url": "https://www.clien.net/service/board/use/19313080",
+   "views": 2216,
+   "likes": 1,
+   "comments": 6,
+   "time_label": "2026-12-22 21:28:42",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 2336,
+   "communities": [
+    "클리앙 사용기"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "695896b18c58",
+   "category": "issue",
+   "source": "웃긴대학",
+   "source_id": "humoruniv",
+   "title": "웃대 문학 대참사.jpg",
+   "url": "https://web.humoruniv.com/board/humor/read.html?table=pds&number=1437916",
+   "views": 774,
+   "likes": 45,
+   "comments": 13,
+   "time_label": "오늘",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 2319,
+   "communities": [
+    "웃긴대학"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "f10f5dbbb49b",
+   "category": "issue",
+   "source": "네이트판",
+   "source_id": "pann",
+   "title": "나만 보고 싶어 하고,",
+   "url": "https://pann.nate.com/talk/375799338",
+   "views": 1483,
+   "likes": 28,
+   "comments": 11,
+   "time_label": "오늘",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 2488,
+   "communities": [
+    "네이트판"
    ],
    "crossCount": 1,
    "related": []
@@ -3330,20 +3267,20 @@
    "related": []
   },
   {
-   "id": "4044453ba67c",
+   "id": "9431dc6f135c",
    "category": "issue",
    "source": "네이트판",
    "source_id": "pann",
-   "title": "와 장원영은 팬들도 예쁘네",
-   "url": "https://pann.nate.com/talk/375799178",
-   "views": 2237,
-   "likes": 2,
-   "comments": 10,
+   "title": "너무 너무",
+   "url": "https://pann.nate.com/talk/375798374",
+   "views": 1535,
+   "likes": 21,
+   "comments": 4,
    "time_label": "오늘",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 2447,
+   "hotScore": 2225,
    "communities": [
     "네이트판"
    ],
@@ -3351,20 +3288,50 @@
    "related": []
   },
   {
-   "id": "2fa5eb29368c",
+   "id": "93dbae3d9ed9",
    "category": "issue",
    "source": "보배드림",
    "source_id": "bobae",
-   "title": "청산하지 못한 더러운 역사",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058810&vdate=",
-   "views": 1408,
-   "likes": 28,
+   "title": "김혜자 가족사",
+   "url": "https://www.bobaedream.co.kr/view?code=humor&No=235370&bm=1",
+   "views": 1499,
+   "likes": 22,
    "comments": 0,
-   "time_label": "01:16",
+   "time_label": "01:30",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 2248,
+   "hotScore": 2159,
+   "communities": [
+    "보배드림"
+   ],
+   "crossCount": 1,
+   "related": [
+    {
+     "source": "보배드림",
+     "title": "김혜자 가족사",
+     "url": "https://www.bobaedream.co.kr/view?code=best&No=1058843&vdate=",
+     "views": 1497,
+     "likes": 22,
+     "comments": 0
+    }
+   ]
+  },
+  {
+   "id": "fae61de50c10",
+   "category": "issue",
+   "source": "보배드림",
+   "source_id": "bobae",
+   "title": "수능 부정행위 관련 대치동 괴담",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058834&vdate=",
+   "views": 1406,
+   "likes": 25,
+   "comments": 0,
+   "time_label": "01:13",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 2156,
    "communities": [
     "보배드림"
    ],
@@ -3378,88 +3345,16 @@
    "source_id": "clien_use",
    "title": "[가난한 개발자]3060 1장, 맥미니4 24GB 장비 최종 정리합니다.",
    "url": "https://www.clien.net/service/board/use/19315810",
-   "views": 1964,
+   "views": 1971,
    "likes": 2,
    "comments": 2,
    "time_label": "2026-12-27 14:09:21",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 2054,
+   "hotScore": 2061,
    "communities": [
     "클리앙 사용기"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "32b4f044d2a8",
-   "category": "issue",
-   "source": "보배드림",
-   "source_id": "bobae",
-   "title": "대구에서 촉법 동물이라 잡으면 경찰서에서 잡아 간다는 ..",
-   "url": "https://www.bobaedream.co.kr/view?code=humor&No=235351&bm=1",
-   "views": 1454,
-   "likes": 21,
-   "comments": 0,
-   "time_label": "12/28",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 2084,
-   "communities": [
-    "보배드림"
-   ],
-   "crossCount": 1,
-   "related": [
-    {
-     "source": "보배드림",
-     "title": "대구에서 촉법 동물이라 잡으면 경찰서에서 잡아 간다는 길냥이..",
-     "url": "https://www.bobaedream.co.kr/view?code=best&No=1058839&vdate=",
-     "views": 1446,
-     "likes": 21,
-     "comments": 0
-    }
-   ]
-  },
-  {
-   "id": "f10f5dbbb49b",
-   "category": "issue",
-   "source": "네이트판",
-   "source_id": "pann",
-   "title": "나만 보고 싶어 하고,",
-   "url": "https://pann.nate.com/talk/375799338",
-   "views": 1345,
-   "likes": 28,
-   "comments": 11,
-   "time_label": "오늘",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 2350,
-   "communities": [
-    "네이트판"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "9431dc6f135c",
-   "category": "issue",
-   "source": "네이트판",
-   "source_id": "pann",
-   "title": "너무 너무",
-   "url": "https://pann.nate.com/talk/375798374",
-   "views": 1503,
-   "likes": 21,
-   "comments": 4,
-   "time_label": "오늘",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 2193,
-   "communities": [
-    "네이트판"
    ],
    "crossCount": 1,
    "related": []
@@ -3495,20 +3390,20 @@
    ]
   },
   {
-   "id": "f7a5d4f13f39",
+   "id": "35a42f13a3e9",
    "category": "issue",
    "source": "보배드림",
    "source_id": "bobae",
-   "title": "매불쇼 최욱에게 보낸 문자",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058811&vdate=",
-   "views": 1390,
-   "likes": 20,
+   "title": "은행서 220억 빌린 해, 대표한테 134억 빌려준 회사 ㄷㄷ",
+   "url": "https://www.bobaedream.co.kr/view?code=humor&No=235342&bm=1",
+   "views": 1656,
+   "likes": 14,
    "comments": 0,
-   "time_label": "00:18",
+   "time_label": "12/28",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 1990,
+   "hotScore": 2076,
    "communities": [
     "보배드림"
    ],
@@ -3522,16 +3417,205 @@
    "source_id": "slr",
    "title": "김어준 마저 민주당 위기론",
    "url": "https://www.slrclub.com/bbs/vx2.php?id=hot_article&no=1476737",
-   "views": 1845,
+   "views": 1878,
    "likes": 4,
    "comments": 0,
    "time_label": "22:10:38",
    "isNsfw": false,
    "isPolitics": true,
    "isSensitive": true,
-   "hotScore": 1965,
+   "hotScore": 1998,
    "communities": [
     "SLR클럽"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "f95a103f1cad",
+   "category": "issue",
+   "source": "SLR클럽",
+   "source_id": "slr",
+   "title": "북조선인민공화국 근황. JPG",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=hot_article&no=1476743",
+   "views": 1987,
+   "likes": 0,
+   "comments": 0,
+   "time_label": "01:49:25",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 1987,
+   "communities": [
+    "SLR클럽"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "5e3af695e7b2",
+   "category": "issue",
+   "source": "네이트판",
+   "source_id": "pann",
+   "title": "결혼상대의 식이장애를 알게됐어요",
+   "url": "https://pann.nate.com/talk/375799093",
+   "views": 1776,
+   "likes": 1,
+   "comments": 9,
+   "time_label": "오늘",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 1941,
+   "communities": [
+    "네이트판"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "a1a598f8522c",
+   "category": "issue",
+   "source": "네이트판",
+   "source_id": "pann",
+   "title": "결혼전에 범죄사실 있는지 떼오라는 예의없는 여자친...",
+   "url": "https://pann.nate.com/talk/375798777",
+   "views": 1689,
+   "likes": 0,
+   "comments": 15,
+   "time_label": "오늘",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 1914,
+   "communities": [
+    "네이트판"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "8dbdd206e69b",
+   "category": "issue",
+   "source": "다모앙",
+   "source_id": "damoang",
+   "title": "한국 남자 평균 외모.jpg",
+   "url": "https://damoang.net/free/7986710",
+   "views": 1500,
+   "likes": 11,
+   "comments": 0,
+   "time_label": "00:24",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 1830,
+   "communities": [
+    "다모앙"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "b9b2069c2805",
+   "category": "issue",
+   "source": "보배드림",
+   "source_id": "bobae",
+   "title": "대한민국 공공기관 평균 연봉 순위 top 100",
+   "url": "https://www.bobaedream.co.kr/view?code=humor&No=235344&bm=1",
+   "views": 1811,
+   "likes": 7,
+   "comments": 0,
+   "time_label": "12/28",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 2021,
+   "communities": [
+    "보배드림"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "27f2622f444c",
+   "category": "issue",
+   "source": "네이트판",
+   "source_id": "pann",
+   "title": "예쁜데",
+   "url": "https://pann.nate.com/talk/375799270",
+   "views": 1083,
+   "likes": 26,
+   "comments": 2,
+   "time_label": "오늘",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 1893,
+   "communities": [
+    "네이트판"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "4c19eb438ce2",
+   "category": "issue",
+   "source": "보배드림",
+   "source_id": "bobae",
+   "title": "대통령 쉴드 쳤는데 당원권 정지 2년!",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058812&vdate=",
+   "views": 1114,
+   "likes": 24,
+   "comments": 0,
+   "time_label": "12/28",
+   "isNsfw": false,
+   "isPolitics": true,
+   "isSensitive": true,
+   "hotScore": 1834,
+   "communities": [
+    "보배드림"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "bd7c21332095",
+   "category": "deal",
+   "source": "다모앙 알뜰",
+   "source_id": "damoang_deal",
+   "title": "[네이버] 국산 스노우 패치 6세대 1세트 붙이는 타이어 체인",
+   "url": "https://damoang.net/economy/84926",
+   "views": 1700,
+   "likes": 2,
+   "comments": 0,
+   "time_label": "12.27",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 1760,
+   "communities": [
+    "다모앙 알뜰"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "452db142b780",
+   "category": "issue",
+   "source": "보배드림",
+   "source_id": "bobae",
+   "title": "북한식 인민투표",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058806&vdate=",
+   "views": 1182,
+   "likes": 21,
+   "comments": 0,
+   "time_label": "12/28",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 1812,
+   "communities": [
+    "보배드림"
    ],
    "crossCount": 1,
    "related": []
@@ -3558,85 +3642,22 @@
    "related": []
   },
   {
-   "id": "27f2622f444c",
-   "category": "issue",
-   "source": "네이트판",
-   "source_id": "pann",
-   "title": "예쁜데",
-   "url": "https://pann.nate.com/talk/375799270",
-   "views": 983,
-   "likes": 26,
-   "comments": 2,
-   "time_label": "오늘",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 1793,
-   "communities": [
-    "네이트판"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "35a42f13a3e9",
-   "category": "issue",
-   "source": "보배드림",
-   "source_id": "bobae",
-   "title": "은행서 220억 빌린 해, 대표한테 134억 빌려준 회사 ㄷㄷ",
-   "url": "https://www.bobaedream.co.kr/view?code=humor&No=235342&bm=1",
-   "views": 1578,
-   "likes": 13,
-   "comments": 0,
-   "time_label": "12/28",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 1968,
-   "communities": [
-    "보배드림"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
    "id": "697995772882",
    "category": "issue",
    "source": "클리앙 사용기",
    "source_id": "clien_use",
    "title": "[테슬라 순정화면 삽질기 #2] 차 화면에서 바로 적는 차계부를 넣었습니다",
    "url": "https://www.clien.net/service/board/use/19315809",
-   "views": 1646,
+   "views": 1656,
    "likes": 1,
    "comments": 0,
    "time_label": "2026-12-27 14:07:06",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 1676,
+   "hotScore": 1686,
    "communities": [
     "클리앙 사용기"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "b9b2069c2805",
-   "category": "issue",
-   "source": "보배드림",
-   "source_id": "bobae",
-   "title": "대한민국 공공기관 평균 연봉 순위 top 100",
-   "url": "https://www.bobaedream.co.kr/view?code=humor&No=235344&bm=1",
-   "views": 1718,
-   "likes": 7,
-   "comments": 0,
-   "time_label": "12/28",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 1928,
-   "communities": [
-    "보배드림"
    ],
    "crossCount": 1,
    "related": []
@@ -3648,14 +3669,35 @@
    "source_id": "pann",
    "title": "너는",
    "url": "https://pann.nate.com/talk/375799099",
-   "views": 1345,
+   "views": 1407,
    "likes": 12,
    "comments": 5,
    "time_label": "오늘",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 1780,
+   "hotScore": 1842,
+   "communities": [
+    "네이트판"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "f1902352cc03",
+   "category": "issue",
+   "source": "네이트판",
+   "source_id": "pann",
+   "title": "사실 여돌복근은 말라서 생기는거긴한데",
+   "url": "https://pann.nate.com/talk/375799147",
+   "views": 1657,
+   "likes": 5,
+   "comments": 1,
+   "time_label": "오늘",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 1822,
    "communities": [
     "네이트판"
    ],
@@ -3669,14 +3711,14 @@
    "source_id": "slr",
    "title": "이곳 SLR클럽에도 거래잠수타시는분 있네요 ㄷㄷ",
    "url": "https://www.slrclub.com/bbs/vx2.php?id=hot_article&no=1476736",
-   "views": 1605,
+   "views": 1625,
    "likes": 2,
    "comments": 0,
    "time_label": "22:20:45",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 1665,
+   "hotScore": 1685,
    "communities": [
     "SLR클럽"
    ],
@@ -3684,41 +3726,20 @@
    "related": []
   },
   {
-   "id": "bd7c21332095",
-   "category": "deal",
-   "source": "다모앙 알뜰",
-   "source_id": "damoang_deal",
-   "title": "[네이버] 국산 스노우 패치 6세대 1세트 붙이는 타이어 체인",
-   "url": "https://damoang.net/economy/84926",
-   "views": 1600,
-   "likes": 2,
-   "comments": 0,
-   "time_label": "12.27",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 1660,
-   "communities": [
-    "다모앙 알뜰"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "1e903e940dfb",
+   "id": "72fe51c23cdc",
    "category": "issue",
    "source": "보배드림",
    "source_id": "bobae",
-   "title": "펌) 오늘 마약기사보고 생각난 사건",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058830&vdate=",
-   "views": 1135,
-   "likes": 22,
+   "title": "IQ가 낮은 사람들은 불관용적이고 우파 성향을 띠는 경향이 ..",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058831&vdate=",
+   "views": 959,
+   "likes": 28,
    "comments": 0,
-   "time_label": "01:27",
+   "time_label": "01:23",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 1795,
+   "hotScore": 1799,
    "communities": [
     "보배드림"
    ],
@@ -3726,20 +3747,20 @@
    "related": []
   },
   {
-   "id": "a1a598f8522c",
+   "id": "c4522444ce6b",
    "category": "issue",
    "source": "네이트판",
    "source_id": "pann",
-   "title": "결혼전에 범죄사실 있는지 떼오라는 예의없는 여자친...",
-   "url": "https://pann.nate.com/talk/375798777",
-   "views": 1425,
-   "likes": 0,
-   "comments": 15,
+   "title": "보기만해도 좋지만",
+   "url": "https://pann.nate.com/talk/375799702",
+   "views": 908,
+   "likes": 22,
+   "comments": 5,
    "time_label": "오늘",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 1650,
+   "hotScore": 1643,
    "communities": [
     "네이트판"
    ],
@@ -3747,62 +3768,20 @@
    "related": []
   },
   {
-   "id": "8dbdd206e69b",
-   "category": "issue",
-   "source": "다모앙",
-   "source_id": "damoang",
-   "title": "한국 남자 평균 외모.jpg",
-   "url": "https://damoang.net/free/7986710",
-   "views": 1300,
-   "likes": 11,
-   "comments": 0,
-   "time_label": "00:24",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 1630,
-   "communities": [
-    "다모앙"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "5e3af695e7b2",
-   "category": "issue",
-   "source": "네이트판",
-   "source_id": "pann",
-   "title": "결혼상대의 식이장애를 알게됐어요",
-   "url": "https://pann.nate.com/talk/375799093",
-   "views": 1474,
-   "likes": 1,
-   "comments": 9,
-   "time_label": "오늘",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 1639,
-   "communities": [
-    "네이트판"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "fae61de50c10",
+   "id": "57f9b1dfcd58",
    "category": "issue",
    "source": "보배드림",
    "source_id": "bobae",
-   "title": "수능 부정행위 관련 대치동 괴담",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058834&vdate=",
-   "views": 922,
-   "likes": 24,
+   "title": "진정한 고대생의 절규. 이미 고려대 학생회의 공작질 이었다!..",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058824&vdate=",
+   "views": 1072,
+   "likes": 23,
    "comments": 0,
-   "time_label": "01:13",
+   "time_label": "12/28",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 1642,
+   "hotScore": 1762,
    "communities": [
     "보배드림"
    ],
@@ -3840,43 +3819,22 @@
    ]
   },
   {
-   "id": "452db142b780",
+   "id": "3c1eb18cc543",
    "category": "issue",
    "source": "보배드림",
    "source_id": "bobae",
-   "title": "북한식 인민투표",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058806&vdate=",
-   "views": 970,
+   "title": "오 버닝썬 다큐 내일 방영시작",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058817&vdate=",
+   "views": 1017,
    "likes": 21,
    "comments": 0,
    "time_label": "12/28",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 1600,
+   "hotScore": 1647,
    "communities": [
     "보배드림"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "c4522444ce6b",
-   "category": "issue",
-   "source": "네이트판",
-   "source_id": "pann",
-   "title": "보기만해도 좋지만",
-   "url": "https://pann.nate.com/talk/375799702",
-   "views": 844,
-   "likes": 22,
-   "comments": 5,
-   "time_label": "오늘",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 1579,
-   "communities": [
-    "네이트판"
    ],
    "crossCount": 1,
    "related": []
@@ -3888,16 +3846,79 @@
    "source_id": "clien_use",
    "title": "13년된 첫 오토매틱 시계 자가수리 후기 ( NH36 호환 무브먼트 교체)",
    "url": "https://www.clien.net/service/board/use/19316375",
-   "views": 1342,
-   "likes": 2,
+   "views": 1362,
+   "likes": 3,
    "comments": 4,
    "time_label": "2026-12-28 14:31:11",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 1462,
+   "hotScore": 1512,
    "communities": [
     "클리앙 사용기"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "d96bb3c86608",
+   "category": "issue",
+   "source": "SLR클럽",
+   "source_id": "slr",
+   "title": "한국 여자수영 기대주 문수아..",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=hot_article&no=1476746",
+   "views": 1393,
+   "likes": 0,
+   "comments": 0,
+   "time_label": "01:40:29",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 1393,
+   "communities": [
+    "SLR클럽"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "933ab943b6de",
+   "category": "issue",
+   "source": "네이트판",
+   "source_id": "pann",
+   "title": "알았다..ㅋㅋ",
+   "url": "https://pann.nate.com/talk/375799598",
+   "views": 839,
+   "likes": 20,
+   "comments": 6,
+   "time_label": "오늘",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 1529,
+   "communities": [
+    "네이트판"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "91b8341b646f",
+   "category": "issue",
+   "source": "SLR클럽",
+   "source_id": "slr",
+   "title": "중국 노래방",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=hot_article&no=1476747",
+   "views": 1361,
+   "likes": 1,
+   "comments": 0,
+   "time_label": "02:01:08",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 1391,
+   "communities": [
+    "SLR클럽"
    ],
    "crossCount": 1,
    "related": []
@@ -3909,14 +3930,14 @@
    "source_id": "slr",
    "title": "도대체 짭라브는 왜따라하는건가요",
    "url": "https://www.slrclub.com/bbs/vx2.php?id=hot_article&no=1476742",
-   "views": 1271,
+   "views": 1340,
    "likes": 1,
    "comments": 0,
    "time_label": "00:12:31",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 1301,
+   "hotScore": 1370,
    "communities": [
     "SLR클럽"
    ],
@@ -3924,20 +3945,20 @@
    "related": []
   },
   {
-   "id": "4c19eb438ce2",
+   "id": "2f02153b267a",
    "category": "issue",
    "source": "보배드림",
    "source_id": "bobae",
-   "title": "대통령 쉴드 쳤는데 당원권 정지 2년!",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058812&vdate=",
-   "views": 875,
-   "likes": 24,
+   "title": "명문대 의대서 립밤 정액 테러..경찰은 \"그냥 재물손괴\" / 사..",
+   "url": "https://www.bobaedream.co.kr/view?code=humor&No=235341&bm=1",
+   "views": 1586,
+   "likes": 0,
    "comments": 0,
    "time_label": "12/28",
    "isNsfw": false,
-   "isPolitics": true,
-   "isSensitive": true,
-   "hotScore": 1595,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 1586,
    "communities": [
     "보배드림"
    ],
@@ -3945,22 +3966,106 @@
    "related": []
   },
   {
-   "id": "f1902352cc03",
+   "id": "77ec77704e3b",
+   "category": "issue",
+   "source": "다모앙",
+   "source_id": "damoang",
+   "title": "이재명 재판 재개 불가능하다고 합니다",
+   "url": "https://damoang.net/free/7986709",
+   "views": 1200,
+   "likes": 5,
+   "comments": 0,
+   "time_label": "00:23",
+   "isNsfw": false,
+   "isPolitics": true,
+   "isSensitive": true,
+   "hotScore": 1350,
+   "communities": [
+    "다모앙"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "c527e9042425",
+   "category": "issue",
+   "source": "보배드림",
+   "source_id": "bobae",
+   "title": "똥파리 박시영이 추미애 선거에 쓴 선거비용",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058820&vdate=",
+   "views": 887,
+   "likes": 23,
+   "comments": 0,
+   "time_label": "00:51",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 1577,
+   "communities": [
+    "보배드림"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "29d43918fe60",
    "category": "issue",
    "source": "네이트판",
    "source_id": "pann",
-   "title": "사실 여돌복근은 말라서 생기는거긴한데",
-   "url": "https://pann.nate.com/talk/375799147",
-   "views": 1366,
-   "likes": 4,
-   "comments": 1,
+   "title": "김고은 상대남배우중 누가 가장 어울리고 좋았음?",
+   "url": "https://pann.nate.com/talk/375800188",
+   "views": 506,
+   "likes": 1,
+   "comments": 54,
    "time_label": "오늘",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 1501,
+   "hotScore": 1346,
    "communities": [
     "네이트판"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "6f8ad1a8830d",
+   "category": "issue",
+   "source": "보배드림",
+   "source_id": "bobae",
+   "title": "확실히 천지일보는 반 김민석 이네. ㅋㅋㅋ",
+   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058827&vdate=",
+   "views": 794,
+   "likes": 26,
+   "comments": 0,
+   "time_label": "01:08",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 1574,
+   "communities": [
+    "보배드림"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "845b4439c3e6",
+   "category": "issue",
+   "source": "클리앙 사용기",
+   "source_id": "clien_use",
+   "title": "M5 Pro 맥북프로 PROLED 사용 후기",
+   "url": "https://www.clien.net/service/board/use/19316560",
+   "views": 1283,
+   "likes": 0,
+   "comments": 3,
+   "time_label": "2026-12-28 20:46:04",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 1328,
+   "communities": [
+    "클리앙 사용기"
    ],
    "crossCount": 1,
    "related": []
@@ -3987,106 +4092,22 @@
    "related": []
   },
   {
-   "id": "933ab943b6de",
+   "id": "73fb37ceeb62",
    "category": "issue",
    "source": "네이트판",
    "source_id": "pann",
-   "title": "알았다..ㅋㅋ",
-   "url": "https://pann.nate.com/talk/375799598",
-   "views": 795,
-   "likes": 20,
-   "comments": 6,
+   "title": "얘가 ㄹㅇ 선녀 얼굴에 나무꾼이지",
+   "url": "https://pann.nate.com/talk/375799150",
+   "views": 1088,
+   "likes": 6,
+   "comments": 0,
    "time_label": "오늘",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 1485,
+   "hotScore": 1268,
    "communities": [
     "네이트판"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "2f02153b267a",
-   "category": "issue",
-   "source": "보배드림",
-   "source_id": "bobae",
-   "title": "명문대 의대서 립밤 정액 테러..경찰은 \"그냥 재물손괴\" / 사..",
-   "url": "https://www.bobaedream.co.kr/view?code=humor&No=235341&bm=1",
-   "views": 1528,
-   "likes": 0,
-   "comments": 0,
-   "time_label": "12/28",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 1528,
-   "communities": [
-    "보배드림"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "845b4439c3e6",
-   "category": "issue",
-   "source": "클리앙 사용기",
-   "source_id": "clien_use",
-   "title": "M5 Pro 맥북프로 PROLED 사용 후기",
-   "url": "https://www.clien.net/service/board/use/19316560",
-   "views": 1245,
-   "likes": 0,
-   "comments": 3,
-   "time_label": "2026-12-28 20:46:04",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 1290,
-   "communities": [
-    "클리앙 사용기"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "57f9b1dfcd58",
-   "category": "issue",
-   "source": "보배드림",
-   "source_id": "bobae",
-   "title": "진정한 고대생의 절규. 이미 고려대 학생회의 공작질 이었다!..",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058824&vdate=",
-   "views": 794,
-   "likes": 22,
-   "comments": 0,
-   "time_label": "12/28",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 1454,
-   "communities": [
-    "보배드림"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "f95a103f1cad",
-   "category": "issue",
-   "source": "SLR클럽",
-   "source_id": "slr",
-   "title": "북조선인민공화국 근황. JPG",
-   "url": "https://www.slrclub.com/bbs/vx2.php?id=hot_article&no=1476743",
-   "views": 1235,
-   "likes": 0,
-   "comments": 0,
-   "time_label": "01:49:25",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 1235,
-   "communities": [
-    "SLR클럽"
    ],
    "crossCount": 1,
    "related": []
@@ -4113,104 +4134,20 @@
    "related": []
   },
   {
-   "id": "29d43918fe60",
-   "category": "issue",
-   "source": "네이트판",
-   "source_id": "pann",
-   "title": "김고은 상대남배우중 누가 가장 어울리고 좋았음?",
-   "url": "https://pann.nate.com/talk/375800188",
-   "views": 427,
-   "likes": 0,
-   "comments": 53,
-   "time_label": "오늘",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 1222,
-   "communities": [
-    "네이트판"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "72fe51c23cdc",
-   "category": "issue",
-   "source": "보배드림",
-   "source_id": "bobae",
-   "title": "IQ가 낮은 사람들은 불관용적이고 우파 성향을 띠는 경향이 ..",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058831&vdate=",
-   "views": 649,
-   "likes": 25,
-   "comments": 0,
-   "time_label": "01:23",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 1399,
-   "communities": [
-    "보배드림"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "77ec77704e3b",
-   "category": "issue",
-   "source": "다모앙",
-   "source_id": "damoang",
-   "title": "이재명 재판 재개 불가능하다고 합니다",
-   "url": "https://damoang.net/free/7986709",
-   "views": 1100,
-   "likes": 4,
-   "comments": 0,
-   "time_label": "00:23",
-   "isNsfw": false,
-   "isPolitics": true,
-   "isSensitive": true,
-   "hotScore": 1220,
-   "communities": [
-    "다모앙"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "73fb37ceeb62",
-   "category": "issue",
-   "source": "네이트판",
-   "source_id": "pann",
-   "title": "얘가 ㄹㅇ 선녀 얼굴에 나무꾼이지",
-   "url": "https://pann.nate.com/talk/375799150",
-   "views": 958,
-   "likes": 4,
-   "comments": 0,
-   "time_label": "오늘",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 1078,
-   "communities": [
-    "네이트판"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
    "id": "fdf9cdb1bb97",
    "category": "issue",
    "source": "다모앙",
    "source_id": "damoang",
    "title": "격하게 더 아무것도 안하고 싶어요.",
    "url": "https://damoang.net/free/7986682",
-   "views": 503,
-   "likes": 18,
+   "views": 572,
+   "likes": 19,
    "comments": 0,
    "time_label": "00:12",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 1043,
+   "hotScore": 1142,
    "communities": [
     "다모앙"
    ],
@@ -4218,46 +4155,182 @@
    "related": []
   },
   {
-   "id": "3c1eb18cc543",
-   "category": "issue",
-   "source": "보배드림",
-   "source_id": "bobae",
-   "title": "오 버닝썬 다큐 내일 방영시작",
-   "url": "https://www.bobaedream.co.kr/view?code=best&No=1058817&vdate=",
-   "views": 789,
-   "likes": 20,
-   "comments": 0,
-   "time_label": "12/28",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 1389,
-   "communities": [
-    "보배드림"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "d96bb3c86608",
+   "id": "746416c29f42",
    "category": "issue",
    "source": "SLR클럽",
    "source_id": "slr",
-   "title": "한국 여자수영 기대주 문수아..",
-   "url": "https://www.slrclub.com/bbs/vx2.php?id=hot_article&no=1476746",
-   "views": 1019,
+   "title": "2026 헤르미온느...",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=hot_article&no=1476755",
+   "views": 1141,
    "likes": 0,
    "comments": 0,
-   "time_label": "01:40:29",
+   "time_label": "03:23:54",
    "isNsfw": false,
    "isPolitics": false,
    "isSensitive": false,
-   "hotScore": 1019,
+   "hotScore": 1141,
    "communities": [
     "SLR클럽"
    ],
    "crossCount": 1,
    "related": []
+  },
+  {
+   "id": "d4bad2da513a",
+   "category": "issue",
+   "source": "SLR클럽",
+   "source_id": "slr",
+   "title": "우영우와 달리 미나미는 감정이 과하네요.",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=hot_article&no=1476744",
+   "views": 1099,
+   "likes": 0,
+   "comments": 0,
+   "time_label": "01:34:03",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 1099,
+   "communities": [
+    "SLR클럽"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "db39e846e718",
+   "category": "deal",
+   "source": "다모앙 알뜰",
+   "source_id": "damoang_deal",
+   "title": "[네이버] 햇반 잡곡밥 210g, 36개, 백미 210g 36개",
+   "url": "https://damoang.net/economy/84961",
+   "views": 916,
+   "likes": 0,
+   "comments": 0,
+   "time_label": "12.28",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 916,
+   "communities": [
+    "다모앙 알뜰"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "dc303c3a5bee",
+   "category": "issue",
+   "source": "SLR클럽",
+   "source_id": "slr",
+   "title": "와이런 영상을 보네요..대견합니다.",
+   "url": "https://www.slrclub.com/bbs/vx2.php?id=hot_article&no=1476752",
+   "views": 916,
+   "likes": 4,
+   "comments": 0,
+   "time_label": "02:32:55",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 1036,
+   "communities": [
+    "SLR클럽"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "37dd51a29cfa",
+   "category": "issue",
+   "source": "다모앙",
+   "source_id": "damoang",
+   "title": "아오...이 문자 하나 받는게 2년이나 걸릴일인가...",
+   "url": "https://damoang.net/free/7986833",
+   "views": 549,
+   "likes": 10,
+   "comments": 0,
+   "time_label": "02:22",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 849,
+   "communities": [
+    "다모앙"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "6d418bb48fc3",
+   "category": "issue",
+   "source": "다모앙",
+   "source_id": "damoang",
+   "title": "이제 총선을 앞두고 본격적인 당무개입이 노골화 되겠군요",
+   "url": "https://damoang.net/free/7986735",
+   "views": 489,
+   "likes": 11,
+   "comments": 0,
+   "time_label": "00:36",
+   "isNsfw": false,
+   "isPolitics": true,
+   "isSensitive": true,
+   "hotScore": 819,
+   "communities": [
+    "다모앙"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "96c4b615ef55",
+   "category": "deal",
+   "source": "다모앙 알뜰",
+   "source_id": "damoang_deal",
+   "title": "[네이버] 소고기 육포 20g 간식 안주 마른안주",
+   "url": "https://damoang.net/economy/84958",
+   "views": 778,
+   "likes": 3,
+   "comments": 0,
+   "time_label": "12.28",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 868,
+   "communities": [
+    "다모앙 알뜰"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "467da4bd34d8",
+   "category": "issue",
+   "source": "딴지일보",
+   "source_id": "ddanzi",
+   "title": "‘청년 정치‘는 ‘2분뉴스 김대호 기자’처럼..",
+   "url": "https://www.ddanzi.com/free/902635988",
+   "views": 0,
+   "likes": 11,
+   "comments": 0,
+   "time_label": "01:57:26",
+   "isNsfw": false,
+   "isPolitics": true,
+   "isSensitive": true,
+   "hotScore": 630,
+   "communities": [
+    "딴지일보",
+    "다모앙"
+   ],
+   "crossCount": 2,
+   "related": [
+    {
+     "source": "다모앙",
+     "title": "‘청년 정치‘는 ‘2분뉴스 김대호 기자’처럼..",
+     "url": "https://damoang.net/free/7986819",
+     "views": 248,
+     "likes": 2,
+     "comments": 0
+    }
+   ]
   },
   {
    "id": "c9c77f791d9c",
@@ -4267,97 +4340,13 @@
    "title": "민주당엔 '민주'가 없고",
    "url": "https://www.ddanzi.com/free/902636390",
    "views": 0,
-   "likes": 8,
+   "likes": 11,
    "comments": 2,
    "time_label": "02:59:10",
    "isNsfw": false,
    "isPolitics": true,
    "isSensitive": true,
-   "hotScore": 270,
-   "communities": [
-    "딴지일보"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "c78c4fe1f583",
-   "category": "issue",
-   "source": "다모앙",
-   "source_id": "damoang",
-   "title": "이건 총만안들었지 쿠데타급인데..",
-   "url": "https://damoang.net/free/7986645",
-   "views": 744,
-   "likes": 7,
-   "comments": 0,
-   "time_label": "12.28",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 954,
-   "communities": [
-    "다모앙"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "cfa6ebba3cf5",
-   "category": "issue",
-   "source": "딴지일보",
-   "source_id": "ddanzi",
-   "title": "AI 컨닝 시험, 부부가 걸렸나 보네요 ㄷㄷㄷ",
-   "url": "https://www.ddanzi.com/free/902635398",
-   "views": 0,
-   "likes": 5,
-   "comments": 5,
-   "time_label": "01:13:58",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 225,
-   "communities": [
-    "딴지일보"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "cd1df39a3185",
-   "category": "issue",
-   "source": "다모앙",
-   "source_id": "damoang",
-   "title": "파키스탄 총만드는 도시 의문이 풀렸습니다",
-   "url": "https://damoang.net/free/7986663",
-   "views": 706,
-   "likes": 2,
-   "comments": 0,
-   "time_label": "00:04",
-   "isNsfw": false,
-   "isPolitics": false,
-   "isSensitive": false,
-   "hotScore": 766,
-   "communities": [
-    "다모앙"
-   ],
-   "crossCount": 1,
-   "related": []
-  },
-  {
-   "id": "7f3dc18b1151",
-   "category": "issue",
-   "source": "딴지일보",
-   "source_id": "ddanzi",
-   "title": "이재명 대형사고 칠거같은데",
-   "url": "https://www.ddanzi.com/free/902635608",
-   "views": 0,
-   "likes": 5,
-   "comments": 4,
-   "time_label": "01:29:56",
-   "isNsfw": false,
-   "isPolitics": true,
-   "isSensitive": true,
-   "hotScore": 210,
+   "hotScore": 360,
    "communities": [
     "딴지일보"
    ],
@@ -4372,13 +4361,13 @@
    "title": "민주당 탈당 마려운데...",
    "url": "https://www.ddanzi.com/free/902636486",
    "views": 0,
-   "likes": 4,
+   "likes": 5,
    "comments": 2,
    "time_label": "03:32:17",
    "isNsfw": false,
    "isPolitics": true,
    "isSensitive": true,
-   "hotScore": 150,
+   "hotScore": 180,
    "communities": [
     "딴지일보"
    ],
@@ -4400,6 +4389,27 @@
    "isPolitics": false,
    "isSensitive": false,
    "hotScore": 135,
+   "communities": [
+    "딴지일보"
+   ],
+   "crossCount": 1,
+   "related": []
+  },
+  {
+   "id": "b2709f8ddec2",
+   "category": "issue",
+   "source": "딴지일보",
+   "source_id": "ddanzi",
+   "title": "당을 분절시킨 새 당대표 혐의, 기각이라니!!",
+   "url": "https://www.ddanzi.com/free/902636300",
+   "views": 0,
+   "likes": 4,
+   "comments": 0,
+   "time_label": "02:42:43",
+   "isNsfw": false,
+   "isPolitics": false,
+   "isSensitive": false,
+   "hotScore": 120,
    "communities": [
     "딴지일보"
    ],
